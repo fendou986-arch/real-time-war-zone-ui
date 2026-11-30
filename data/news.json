@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-11-30T09:47:13.834061+00:00",
-  "source": "rss",
+  "generatedAt": "2026-11-30T22:56:35Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
-      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 30 Nov 2026 06:03:19 GMT"
+      "title": "সৌদি আরবের জেদ্দা বন্দর ও গ্যাস স্থাপনায় হামলা",
+      "url": "https://www.mzamin.com/article/65277",
+      "domain": "mzamin.com",
+      "seendate": "20261130T044500Z"
     },
     {
-      "title": "Kim Jong Un to visit China, says state media",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 30 Nov 2026 06:37:43 GMT"
+      "title": "Chiến sự Yemen có thể kết thúc ngay lập tức nếu Houthi chịu đàm phán",
+      "url": "https://baomoi.com/chien-su-yemen-co-the-ket-thuc-ngay-lap-tuc-neu-houthi-chiu-dam-phan-c56632250.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261130T013000Z"
     },
     {
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 30 Nov 2026 06:29:34 GMT"
+      "title": "Husiler Cidde Limanı  nı vurduğunu duyurdu ! Hürmüz kapalıyken Suudi petrolünün kapısı",
+      "url": "https://www.haberler.com/dunya/husiler-cidde-limanini-vurdugunu-duyurdu-hurmuz-20474862-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261130T043000Z"
     },
     {
-      "title": "Musetti leads Italy to fourth straight Davis Cup",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 29 Nov 2026 23:53:23 GMT"
+      "title": "На пути к новой ядерной эре",
+      "url": "https://www.zavtra.ru/blogs/na_puti_k_novoj_yadernoj_ere",
+      "domain": "zavtra.ru",
+      "seendate": "20261130T011500Z"
     },
     {
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 29 Nov 2026 17:36:28 GMT"
+      "title": "Ukraine đánh 40 mục tiêu dầu mỏ và quốc phòng Nga trong 50 ngày như thế nào ? ",
+      "url": "https://baomoi.com/ukraine-danh-40-muc-tieu-dau-mo-va-quoc-phong-nga-trong-50-ngay-nhu-the-nao-c56633836.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261130T044500Z"
     },
     {
-      "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
-      "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 30 Nov 2026 09:23:59 +0000"
+      "title": "巴基斯坦出兵了 支援沙特防御任务 _ 军事频道 _ 中华网",
+      "url": "https://military.china.com/news/13004177/20261130/49917805.html",
+      "domain": "military.china.com",
+      "seendate": "20261130T004500Z"
     },
     {
-      "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
-      "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 30 Nov 2026 09:20:14 +0000"
+      "title": "Nóng 30 / 11 : Mỹ chặn đứng 6 UAV xâm nhập căn cứ Anh",
+      "url": "http://vov.vn/the-gioi/nong-the-gioi-hom-nay-3011-my-chan-dung-6-uav-xam-nhap-can-cu-khong-quan-anh-post1354246.vov",
+      "domain": "vov.vn",
+      "seendate": "20261130T004500Z"
     },
     {
-      "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
-      "url": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 30 Nov 2026 09:05:50 +0000"
+      "title": "Ông Zelensky ra tối hậu thư về thỏa thuận hòa bình do Mỹ làm trung gian",
+      "url": "https://baomoi.com/ong-zelensky-ra-toi-hau-thu-ve-thoa-thuan-hoa-binh-do-my-lam-trung-gian-c56632323.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261130T014500Z"
     },
     {
-      "title": "Spain’s far right is triumphant, but the left is not defeated",
-      "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 30 Nov 2026 08:58:01 +0000"
+      "title": "Финансирование Европой Украины не предполагает мирного соглашения в принципе",
+      "url": "https://www.vesti.ru/ns/finansirovanie-evropoj-ukrainy-ne-predpolagaet-mirnogo-soglasheniya-v-principe",
+      "domain": "vesti.ru",
+      "seendate": "20261130T064500Z"
     },
     {
-      "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 30 Nov 2026 08:44:22 +0000"
+      "title": "تراجع كميات الشحنات العسكرية الأمريكية لأوكرانيا بنحو الثلث – قناة المنار",
+      "url": "https://www.almanar.com.lb/article/1403817/",
+      "domain": "almanar.com.lb",
+      "seendate": "20261130T011500Z"
+    },
+    {
+      "title": "巴基斯坦出兵沙特释放什么信号 任务与使命显现 _ 军事频道 _ 中华网",
+      "url": "https://military.china.com/news/13004177/20261130/49918487.html",
+      "domain": "military.china.com",
+      "seendate": "20261130T053000Z"
+    },
+    {
+      "title": "Pakistan xác nhận triển khai quân đội tới Ả Rập Xê Út theo hiệp ước phòng thủ chung",
+      "url": "https://baomoi.com/pakistan-xac-nhan-trien-khai-quan-doi-toi-a-rap-xe-ut-theo-hiep-uoc-phong-thu-chung-c56632391.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261130T014500Z"
     }
   ]
 }
