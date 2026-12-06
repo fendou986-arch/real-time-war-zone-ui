@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-05T21:33:30Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-06T02:42:18.005029+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Guerre en Ukraine : Kiev déplore 4 morts ; la Russie appelée à négocier  sans plus tarder ",
-      "url": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205",
-      "domain": "la-croix.com",
-      "seendate": "20261205T123000Z"
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 05 Dec 2026 21:48:29 GMT"
     },
     {
-      "title": "Trois pétroliers attaqués au large des Émirats ( agences maritimes ) ",
-      "url": "http://www.seneweb.com/fr/news/International/trois-petroliers-attaques-au-large-des-emirats-agences-maritimes_n_999005592.html",
-      "domain": "seneweb.com",
-      "seendate": "20261205T123000Z"
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 05 Dec 2026 23:09:51 GMT"
     },
     {
-      "title": "Saudi Arabia accuses Houthis of port attack , and other Mideast news – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/world/2026/12/05/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
-      "domain": "winnipegfreepress.com",
-      "seendate": "20261205T123000Z"
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 05 Dec 2026 10:04:08 GMT"
     },
     {
-      "title": "Saudi Arabia accuses Houthis of port attack , and other Mideast news",
-      "url": "http://www.dailyadvance.com/news/national/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/article_eed4bfab-9924-557f-90d3-6ad20ed4cd77.html",
-      "domain": "dailyadvance.com",
-      "seendate": "20261205T123000Z"
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 05 Dec 2026 20:46:13 GMT"
     },
     {
-      "title": "هجوم حوثي على ميناء فرسان السعودي ، واعتراض صاروخ باتجاه الرياض",
-      "url": "https://cedarnews.net/bbc/1239781/%D9%87%D8%AC%D9%88%D9%85-%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D9%81%D8%B1%D8%B3%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%8C-%D9%88%D8%A7%D8%B9/",
-      "domain": "cedarnews.net",
-      "seendate": "20261205T123000Z"
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 05 Dec 2026 19:04:15 GMT"
     },
     {
-      "title": "US F - 16 aircraft downed near Hormuz : What happened and how ? ",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
-      "domain": "aljazeera.com",
-      "seendate": "20261205T123000Z"
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 06 Dec 2026 02:28:16 +0000"
     },
     {
-      "title": "Streeting says Poland is right amid call to shoot down missiles over Ukraine",
-      "url": "https://www.eadt.co.uk/news/national/26791434.streeting-says-poland-right-amid-call-shoot-missiles-ukraine/",
-      "domain": "eadt.co.uk",
-      "seendate": "20261205T123000Z"
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 06 Dec 2026 02:19:56 +0000"
     },
     {
-      "title": "Šéfka britskej tajnej služby varuje : Rusko stupňuje tajné operácie v Európe , svet čakajú ťažké časy",
-      "url": "https://www.topky.sk/cl/11/9572315/Sefka-britskej-tajnej-sluzby-varuje--Rusko-stupnuje-tajne-operacie-v-Europe--svet-cakaju-tazke-casy",
-      "domain": "topky.sk",
-      "seendate": "20261205T123000Z"
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 06 Dec 2026 02:02:16 +0000"
     },
     {
-      "title": "Guerre au Moyen - Orient  : pétroliers attaqués au large des Émirats  ; crash dun F - 16 près dOrmuz",
-      "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-280-moyen-orient-bilan-resume-aujourdhui-20261205",
-      "domain": "la-croix.com",
-      "seendate": "20261205T123000Z"
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 06 Dec 2026 02:00:38 +0000"
     },
     {
-      "title": "الكرملين : مقترح استقبال الأوروبيين في موسكو للحوار ما زال ساريا",
-      "url": "https://www.vetogate.com/5784860",
-      "domain": "vetogate.com",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Absturz nahe Hormus : US - Drohnenboot rettet F - 16 - Piloten",
-      "url": "https://www.merkur.de/politik/absturz-nahe-hormus-us-drohnenboot-rettet-16-piloten-zr-94624472.html",
-      "domain": "merkur.de",
-      "seendate": "20261205T123000Z"
-    },
-    {
-      "title": "Absturz nahe Hormus : US - Drohnenboot rettet F - 16 - Piloten",
-      "url": "http://www.merkur.de/politik/absturz-nahe-hormus-us-drohnenboot-rettet-16-piloten-zr-94624472.html",
-      "domain": "merkur.de",
-      "seendate": "20261205T123000Z"
+      "title": "France to slash Russian tourist visas by half in 2027",
+      "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 06 Dec 2026 01:31:54 +0000"
     }
   ]
 }
