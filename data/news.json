@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-07T09:46:54.700704+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-07T23:22:40Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 07 Dec 2026 09:34:52 GMT"
+      "title": "Mỹ lên tiếng vụ tiêm kích F - 16 bị bắn rơi gần Hormuz",
+      "url": "https://baomoi.com/my-len-tieng-vu-tiem-kich-f-16-bi-ban-roi-gan-hormuz-c56695736.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 07 Dec 2026 07:41:57 GMT"
+      "title": "Авіаудар по Ізюму : кількість постраждалих зросла до 17 , двоє загиблих",
+      "url": "https://www.ukrinform.ua/rubric-regions/4192535-aviaudar-po-izumu-kilkist-postrazdalih-zrosla-do-17-dvoe-zagiblih.html",
+      "domain": "ukrinform.ua",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 07 Dec 2026 00:45:21 GMT"
+      "title": "Πεντάγωνο : Κατάργηση του όρου « φίλια πυρά » μετά την πτώση του F16 στα Στενά του Ορμούζ",
+      "url": "https://www.inewsgr.com/351/pentagono-katargisi-tou-orou-filia-pyra-meta-tin-ptosi-tou-F16-sta-stena-tou-ormouz.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 07 Dec 2026 04:25:00 GMT"
+      "title": "Франція попередила про посилення російських атак на Україну",
+      "url": "https://glavcom.ua/country/politics/frantsija-poperedila-pro-posilennja-rosijskikh-atak-na-ukrajinu-reuters-1160561.html",
+      "domain": "glavcom.ua",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Mon, 07 Dec 2026 09:27:38 GMT"
+      "title": "Песков : Спецслужбы проверят планы ФРГ передавать Киеву координаты целей :: Новости дня / ВЗГЛЯД",
+      "url": "https://vz.ru/news/2026/12/7/1485489.html",
+      "domain": "vz.ru",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 07 Dec 2026 09:20:22 +0000"
+      "title": "Mattarella laments attacks on civilians , media at Humanity in War conference - Politics",
+      "url": "https://www.ansa.it/english/news/politics/2026/12/07/mattarella-laments-attacks-on-civilians-media-at-humanity-in-war-conference_8dbb6b50-ed74-4a4a-b3dc-6d765280a261.html",
+      "domain": "ansa.it",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-      "url": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 07 Dec 2026 09:16:45 +0000"
+      "title": "WW3 fears as Putin  to launch new nuke - capable hypersonic missile  - NATO rushes in planes",
+      "url": "https://www.aol.co.uk/articles/ww3-fears-putin-launch-nuke-105900000.html",
+      "domain": "aol.co.uk",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "Nepal flood survivors wait for aid as winter sets in",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 07 Dec 2026 09:12:26 +0000"
+      "title": "Mattarella :  Tra Gaza , Ucraina e Sudan ormai si aggrediscono i popoli . Per le violazioni servono sanzioni  ",
+      "url": "https://gazzettadelsud.it/articoli/societa/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli-per-le-violazioni-servono-sanzioni-7b409b50-b1bd-4faa-882b-f66721f14e1f/",
+      "domain": "gazzettadelsud.it",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 07 Dec 2026 08:53:59 +0000"
+      "title": "У Києві чоловік викрав планшет у медиків швидкої та продав його знайомому",
+      "url": "https://kp.ua/ua/incidents/a740071-u-kijevi-cholovik-vikrav-planshet-u-medikiv-shvidkoji-ta-prodav-joho-znajomomu",
+      "domain": "kp.ua",
+      "seendate": "20261207T114500Z"
     },
     {
-      "title": "‘Eisenkot’s new government will be more stable than people think’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Mon, 07 Dec 2026 08:51:35 +0000"
+      "title": "Mattarella :  Per le violazioni servono sanzioni . Il Papa :  Sconcertante il disprezzo per il diritto umanitario  - Notizie",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
+      "domain": "ansa.it",
+      "seendate": "20261207T114500Z"
+    },
+    {
+      "title": "Як закінчиться війна – Сирський назвав свою версію | Новини України",
+      "url": "https://news.liga.net/ua/war/news/syrskyy-nazvav-naybilsh-realistychnyy-stsenariy-zavershennia-viyny",
+      "domain": "news.liga.net",
+      "seendate": "20261207T114500Z"
+    },
+    {
+      "title": "Mattarella : « Tra Gaza e Ucraina ormai si aggrediscono i popoli , per violazioni servono sanzioni : pieno sostegno a Corti internazionali » ",
+      "url": "https://www.ilmessaggero.it/politica/mattarella_guerra_gaza_ucraina_ultime_notizie-9936871.html",
+      "domain": "ilmessaggero.it",
+      "seendate": "20261207T114500Z"
     }
   ]
 }
