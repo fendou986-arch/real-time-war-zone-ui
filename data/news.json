@@ -1,13 +1,25 @@
 {
-  "generatedAt": "2026-12-06T19:03:11.601593+00:00",
+  "generatedAt": "2026-12-07T01:09:05.467404+00:00",
   "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "domain": "BBC",
-      "seendate": "Sun, 06 Dec 2026 10:51:18 GMT"
+      "seendate": "Sun, 06 Dec 2026 22:43:46 GMT"
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Mon, 07 Dec 2026 00:45:21 GMT"
+    },
+    {
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 06 Dec 2026 13:04:25 GMT"
     },
     {
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
@@ -22,46 +34,34 @@
       "seendate": "Sun, 06 Dec 2026 16:45:33 GMT"
     },
     {
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 06 Dec 2026 12:17:02 GMT"
-    },
-    {
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 06 Dec 2026 16:45:42 GMT"
-    },
-    {
-      "title": "Flash floods tear through villages in Indonesia’s Aceh",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "title": "US military launches another boat strike in Caribbean Sea, killing two",
+      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Sun, 06 Dec 2026 18:48:24 +0000"
+      "seendate": "Mon, 07 Dec 2026 00:40:11 +0000"
     },
     {
-      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
-      "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+      "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Sun, 06 Dec 2026 18:38:57 +0000"
+      "seendate": "Mon, 07 Dec 2026 00:04:59 +0000"
     },
     {
-      "title": "Why are right-wing parties winning more votes in Europe?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Sun, 06 Dec 2026 18:25:05 +0000"
+      "seendate": "Mon, 07 Dec 2026 00:00:00 +0000"
     },
     {
-      "title": "Iran grants women motorcycle licences, requires hijab",
-      "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+      "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Sun, 06 Dec 2026 18:00:11 +0000"
+      "seendate": "Sun, 06 Dec 2026 23:48:53 +0000"
     },
     {
-      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Sun, 06 Dec 2026 16:49:47 +0000"
+      "seendate": "Sun, 06 Dec 2026 23:36:49 +0000"
     }
   ]
 }
