@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-08T08:24:56Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-08T20:42:26.735762+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Mỹ lên tiếng vụ tiêm kích F - 16 bị bắn rơi gần Hormuz",
-      "url": "https://baomoi.com/my-len-tieng-vu-tiem-kich-f-16-bi-ban-roi-gan-hormuz-c56695736.epi",
-      "domain": "baomoi.com",
-      "seendate": "20261207T114500Z"
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Tue, 08 Dec 2026 17:47:05 GMT"
     },
     {
-      "title": "Авіаудар по Ізюму : кількість постраждалих зросла до 17 , двоє загиблих",
-      "url": "https://www.ukrinform.ua/rubric-regions/4192535-aviaudar-po-izumu-kilkist-postrazdalih-zrosla-do-17-dvoe-zagiblih.html",
-      "domain": "ukrinform.ua",
-      "seendate": "20261207T114500Z"
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Tue, 08 Dec 2026 16:56:50 GMT"
     },
     {
-      "title": "Πεντάγωνο : Κατάργηση του όρου « φίλια πυρά » μετά την πτώση του F16 στα Στενά του Ορμούζ",
-      "url": "https://www.inewsgr.com/351/pentagono-katargisi-tou-orou-filia-pyra-meta-tin-ptosi-tou-F16-sta-stena-tou-ormouz.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261207T114500Z"
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Tue, 08 Dec 2026 18:58:15 GMT"
     },
     {
-      "title": "Франція попередила про посилення російських атак на Україну",
-      "url": "https://glavcom.ua/country/politics/frantsija-poperedila-pro-posilennja-rosijskikh-atak-na-ukrajinu-reuters-1160561.html",
-      "domain": "glavcom.ua",
-      "seendate": "20261207T114500Z"
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Tue, 08 Dec 2026 19:15:56 GMT"
     },
     {
-      "title": "Песков : Спецслужбы проверят планы ФРГ передавать Киеву координаты целей :: Новости дня / ВЗГЛЯД",
-      "url": "https://vz.ru/news/2026/12/7/1485489.html",
-      "domain": "vz.ru",
-      "seendate": "20261207T114500Z"
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Tue, 08 Dec 2026 17:18:43 GMT"
     },
     {
-      "title": "Mattarella laments attacks on civilians , media at Humanity in War conference - Politics",
-      "url": "https://www.ansa.it/english/news/politics/2026/12/07/mattarella-laments-attacks-on-civilians-media-at-humanity-in-war-conference_8dbb6b50-ed74-4a4a-b3dc-6d765280a261.html",
-      "domain": "ansa.it",
-      "seendate": "20261207T114500Z"
+      "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Tue, 08 Dec 2026 20:33:18 +0000"
     },
     {
-      "title": "WW3 fears as Putin  to launch new nuke - capable hypersonic missile  - NATO rushes in planes",
-      "url": "https://www.aol.co.uk/articles/ww3-fears-putin-launch-nuke-105900000.html",
-      "domain": "aol.co.uk",
-      "seendate": "20261207T114500Z"
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Tue, 08 Dec 2026 20:32:03 +0000"
     },
     {
-      "title": "Mattarella :  Tra Gaza , Ucraina e Sudan ormai si aggrediscono i popoli . Per le violazioni servono sanzioni  ",
-      "url": "https://gazzettadelsud.it/articoli/societa/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli-per-le-violazioni-servono-sanzioni-7b409b50-b1bd-4faa-882b-f66721f14e1f/",
-      "domain": "gazzettadelsud.it",
-      "seendate": "20261207T114500Z"
+      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Tue, 08 Dec 2026 20:29:18 +0000"
     },
     {
-      "title": "У Києві чоловік викрав планшет у медиків швидкої та продав його знайомому",
-      "url": "https://kp.ua/ua/incidents/a740071-u-kijevi-cholovik-vikrav-planshet-u-medikiv-shvidkoji-ta-prodav-joho-znajomomu",
-      "domain": "kp.ua",
-      "seendate": "20261207T114500Z"
+      "title": "Jewish student disrupts AfD vote in German state parliament",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Tue, 08 Dec 2026 20:20:39 +0000"
     },
     {
-      "title": "Mattarella :  Per le violazioni servono sanzioni . Il Papa :  Sconcertante il disprezzo per il diritto umanitario  - Notizie",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
-      "domain": "ansa.it",
-      "seendate": "20261207T114500Z"
-    },
-    {
-      "title": "Як закінчиться війна – Сирський назвав свою версію | Новини України",
-      "url": "https://news.liga.net/ua/war/news/syrskyy-nazvav-naybilsh-realistychnyy-stsenariy-zavershennia-viyny",
-      "domain": "news.liga.net",
-      "seendate": "20261207T114500Z"
-    },
-    {
-      "title": "Mattarella : « Tra Gaza e Ucraina ormai si aggrediscono i popoli , per violazioni servono sanzioni : pieno sostegno a Corti internazionali » ",
-      "url": "https://www.ilmessaggero.it/politica/mattarella_guerra_gaza_ucraina_ultime_notizie-9936871.html",
-      "domain": "ilmessaggero.it",
-      "seendate": "20261207T114500Z"
+      "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Tue, 08 Dec 2026 19:51:10 +0000"
     }
   ]
 }
