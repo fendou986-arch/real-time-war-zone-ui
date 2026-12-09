@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-09T05:08:05.240966+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-09T18:53:45Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 08 Dec 2026 17:47:05 GMT"
+      "title": "Les Houthis du Yémen menacent de frapper un gratte - ciel emblématique de Riyad",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/08/les-houthis-du-yemen-menacent-de-frapper-un-gratte-ciel-emblematique-de-riyad-KDMIHHEGUNCEVBKUTXAGHL76TE/",
+      "domain": "lalibre.be",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 08 Dec 2026 16:56:50 GMT"
+      "title": "Guerre au Moyen - Orient . Riyad  : 13 blessés dans lattaque par les Houthis de la tour emblématique Kingdom Center",
+      "url": "https://www.bienpublic.com/defense-guerre-conflit/2026/12/09/riyad-13-blesses-dans-l-attaque-par-les-houthis-de-la-tour-emblematique-kingdom-center",
+      "domain": "bienpublic.com",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 08 Dec 2026 18:58:15 GMT"
+      "title": "Втрати ворога станом на 9 грудня 2026 : свіжі дані Генштабу та ціна розбитої техніки",
+      "url": "https://glavcom.ua/country/incidents/vtrati-voroha-stanom-na-9-hrudnja-2026-svizhi-dani-henshtabu-ta-tsina-rozbitoji-tekhniki-1160844.html",
+      "domain": "glavcom.ua",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 08 Dec 2026 19:15:56 GMT"
+      "title": "المفتش العام للبنتاغون : تكلفة العمليات ضد إيران بلغت 46 . 6 مليار دولار",
+      "url": "https://www.aljazeera.net/news/2026/12/9/%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%B4-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A8%D9%86%D8%AA%D8%A7%D8%BA%D9%88%D9%86-%D8%AA%D9%83%D9%84%D9%81%D8%A9",
+      "domain": "aljazeera.net",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 08 Dec 2026 17:18:43 GMT"
+      "title": "Taliban Pakistan  ın istihbarat tesisini vurdu ! 24 kişi hayatını kaybetti",
+      "url": "https://www.haberler.com/haberler/taliban-pakistanin-istihbarat-tesisini-vurdu-24-20506495-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 09 Dec 2026 04:45:03 +0000"
+      "title": "Генштаб назвав втрати Росії станом на 9 грудня",
+      "url": "https://ua.korrespondent.net/ukraine/4935564-henshtab-nazvav-vtraty-rosii-stanom-na-9-hrudnia",
+      "domain": "ua.korrespondent.net",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "Protests hit Canada over bill to speed major projects",
-      "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 09 Dec 2026 04:25:18 +0000"
+      "title": "Названы потери России по состоянию на 9 декабря",
+      "url": "https://korrespondent.net/ukraine/4935564-nazvany-potery-rossyy-po-sostoianyui-na-9-dekabria",
+      "domain": "korrespondent.net",
+      "seendate": "20261209T063000Z"
     },
     {
-      "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-      "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 09 Dec 2026 03:01:04 +0000"
+      "title": " 【 新聞第一線 】 內鬼投美 ！ 供出伊朗巨款 白手套竟吞錢 ！ | 川習會 | 製毒原料 | 伊朗局勢",
+      "url": "https://www.ntdtv.com/b5/2026/12/09/a104157586.html",
+      "domain": "ntdtv.com",
+      "seendate": "20261209T151500Z"
     },
     {
-      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 09 Dec 2026 02:08:01 +0000"
+      "title": "Франция започва разработването на балистична ракета с обсег от 2500 километра",
+      "url": "https://news.bg/int-politics/frantsiya-zapochva-razrabotvaneto-na-balistichna-raketa-s-obseg-ot-2500-kilometra.html",
+      "domain": "news.bg",
+      "seendate": "20261209T151500Z"
     },
     {
-      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-      "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 09 Dec 2026 02:02:52 +0000"
+      "title": "Νέα κλιμάκωση Ρωσίας - Ευρώπης : Πυρηνικές απειλές από τη Μόσχα , φόβοι επίθεσης στο ΝΑΤΟ και τελεσίγραφο Τραμπ",
+      "url": "https://www.tothemaonline.com/Article/481855/nea-klimakwsh-rwsias-eyrwphs-pyrhnikes-apeiles-apo-th-mosha-foboi-epitheshs-sto-nato-kai-telesigrafo-tramp",
+      "domain": "tothemaonline.com",
+      "seendate": "20261209T063000Z"
+    },
+    {
+      "title": "2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing",
+      "url": "https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "seendate": "20261209T151500Z"
+    },
+    {
+      "title": "إعلام روسي : شبح الحرب الشاملة يخيم على أوروبا",
+      "url": "https://www.aljazeera.net/politics/2026/12/8/%D9%83%D8%AA%D8%A7%D8%A8-%D8%B1%D9%88%D8%B3-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D8%B0%D8%B1%D9%88%D8%A9-%D8%A3%D8%B2%D9%85%D8%A7%D8%AA%D9%87%D8%A7-%D9%81%D9%87%D9%84",
+      "domain": "aljazeera.net",
+      "seendate": "20261209T063000Z"
     }
   ]
 }
