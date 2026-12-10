@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-09T18:53:45Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-10T08:01:15.868193+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Les Houthis du Yémen menacent de frapper un gratte - ciel emblématique de Riyad",
-      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/08/les-houthis-du-yemen-menacent-de-frapper-un-gratte-ciel-emblematique-de-riyad-KDMIHHEGUNCEVBKUTXAGHL76TE/",
-      "domain": "lalibre.be",
-      "seendate": "20261209T063000Z"
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 10 Dec 2026 05:49:20 GMT"
     },
     {
-      "title": "Guerre au Moyen - Orient . Riyad  : 13 blessés dans lattaque par les Houthis de la tour emblématique Kingdom Center",
-      "url": "https://www.bienpublic.com/defense-guerre-conflit/2026/12/09/riyad-13-blesses-dans-l-attaque-par-les-houthis-de-la-tour-emblematique-kingdom-center",
-      "domain": "bienpublic.com",
-      "seendate": "20261209T063000Z"
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 10 Dec 2026 00:27:23 GMT"
     },
     {
-      "title": "Втрати ворога станом на 9 грудня 2026 : свіжі дані Генштабу та ціна розбитої техніки",
-      "url": "https://glavcom.ua/country/incidents/vtrati-voroha-stanom-na-9-hrudnja-2026-svizhi-dani-henshtabu-ta-tsina-rozbitoji-tekhniki-1160844.html",
-      "domain": "glavcom.ua",
-      "seendate": "20261209T063000Z"
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 10 Dec 2026 03:59:52 GMT"
     },
     {
-      "title": "المفتش العام للبنتاغون : تكلفة العمليات ضد إيران بلغت 46 . 6 مليار دولار",
-      "url": "https://www.aljazeera.net/news/2026/12/9/%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%B4-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A8%D9%86%D8%AA%D8%A7%D8%BA%D9%88%D9%86-%D8%AA%D9%83%D9%84%D9%81%D8%A9",
-      "domain": "aljazeera.net",
-      "seendate": "20261209T063000Z"
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 10 Dec 2026 07:27:46 GMT"
     },
     {
-      "title": "Taliban Pakistan  ın istihbarat tesisini vurdu ! 24 kişi hayatını kaybetti",
-      "url": "https://www.haberler.com/haberler/taliban-pakistanin-istihbarat-tesisini-vurdu-24-20506495-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261209T063000Z"
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Wed, 09 Dec 2026 23:05:22 GMT"
     },
     {
-      "title": "Генштаб назвав втрати Росії станом на 9 грудня",
-      "url": "https://ua.korrespondent.net/ukraine/4935564-henshtab-nazvav-vtraty-rosii-stanom-na-9-hrudnia",
-      "domain": "ua.korrespondent.net",
-      "seendate": "20261209T063000Z"
+      "title": "Storms claim more victims as they batter Gaza’s displaced population",
+      "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 10 Dec 2026 07:25:54 +0000"
     },
     {
-      "title": "Названы потери России по состоянию на 9 декабря",
-      "url": "https://korrespondent.net/ukraine/4935564-nazvany-potery-rossyy-po-sostoianyui-na-9-dekabria",
-      "domain": "korrespondent.net",
-      "seendate": "20261209T063000Z"
+      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 10 Dec 2026 07:06:52 +0000"
     },
     {
-      "title": " 【 新聞第一線 】 內鬼投美 ！ 供出伊朗巨款 白手套竟吞錢 ！ | 川習會 | 製毒原料 | 伊朗局勢",
-      "url": "https://www.ntdtv.com/b5/2026/12/09/a104157586.html",
-      "domain": "ntdtv.com",
-      "seendate": "20261209T151500Z"
+      "title": "When Israeli raids in occupied West Bank homes kill",
+      "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 10 Dec 2026 06:52:41 +0000"
     },
     {
-      "title": "Франция започва разработването на балистична ракета с обсег от 2500 километра",
-      "url": "https://news.bg/int-politics/frantsiya-zapochva-razrabotvaneto-na-balistichna-raketa-s-obseg-ot-2500-kilometra.html",
-      "domain": "news.bg",
-      "seendate": "20261209T151500Z"
+      "title": "Cyberattacks against Australia’s retailers expand",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 10 Dec 2026 06:50:32 +0000"
     },
     {
-      "title": "Νέα κλιμάκωση Ρωσίας - Ευρώπης : Πυρηνικές απειλές από τη Μόσχα , φόβοι επίθεσης στο ΝΑΤΟ και τελεσίγραφο Τραμπ",
-      "url": "https://www.tothemaonline.com/Article/481855/nea-klimakwsh-rwsias-eyrwphs-pyrhnikes-apeiles-apo-th-mosha-foboi-epitheshs-sto-nato-kai-telesigrafo-tramp",
-      "domain": "tothemaonline.com",
-      "seendate": "20261209T063000Z"
-    },
-    {
-      "title": "2028 ambitions , Iran war , Nvidia row : Marco Rubio faces grilling at year - end briefing",
-      "url": "https://timesofindia.indiatimes.com/world/us/2028-ambitions-iran-war-nvidia-row-marco-rubio-faces-grilling-at-year-end-briefing/articleshow/136596309.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seendate": "20261209T151500Z"
-    },
-    {
-      "title": "إعلام روسي : شبح الحرب الشاملة يخيم على أوروبا",
-      "url": "https://www.aljazeera.net/politics/2026/12/8/%D9%83%D8%AA%D8%A7%D8%A8-%D8%B1%D9%88%D8%B3-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D8%B0%D8%B1%D9%88%D8%A9-%D8%A3%D8%B2%D9%85%D8%A7%D8%AA%D9%87%D8%A7-%D9%81%D9%87%D9%84",
-      "domain": "aljazeera.net",
-      "seendate": "20261209T063000Z"
+      "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+      "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 10 Dec 2026 06:39:53 +0000"
     }
   ]
 }
