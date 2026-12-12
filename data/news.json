@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-11T16:56:25.095076+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-12T08:34:40Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 11 Dec 2026 14:22:47 GMT"
+      "title": "日本在北海道部署远程导弹 ， 分析人士 ： 这是事关东北亚安全的里程碑事件",
+      "url": "https://www.voachinese.com/a/japan-deploys-long-range-missiles-near-russia--20261211/8234049.html",
+      "domain": "voachinese.com",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 11 Dec 2026 11:40:39 GMT"
+      "title": "以色列新防长 ： 无意吞并加沙土地 恢复打击定居者暴力",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvpsp3027577.shtml",
+      "domain": "finance.sina.com.cn",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 11 Dec 2026 08:02:42 GMT"
+      "title": "以新防长 ： 无意吞并加沙土地 恢复打击定居者暴力",
+      "url": "https://www.yicai.com/brief/103479500.html",
+      "domain": "yicai.com",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 11 Dec 2026 04:17:38 GMT"
+      "title": "Putin – Trump Sepakati Pertukaran 3 . 404 Tahanan",
+      "url": "https://news.republika.co.id/berita/tpwqwb451/putintrump-sepakati-pertukaran-3404-tahanan",
+      "domain": "news.republika.co.id",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 11 Dec 2026 15:11:21 GMT"
+      "title": "中国珠海航展示新式军力 ； 分析人士 ： 美军正努力维持优势",
+      "url": "https://www.voachinese.com/a/zhuhai-airshow-china-20261211/8234072.html",
+      "domain": "voachinese.com",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 11 Dec 2026 16:22:34 +0000"
+      "title": "Обмен пленными - Уиткофф назвал вероятные сроки",
+      "url": "https://glavred.info/world/krupneyshiy-obmen-plennymi-mezhdu-ukrainoy-i-rf-uitkoff-nazval-sroki-10820273.html",
+      "domain": "glavred.info",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-      "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 11 Dec 2026 15:29:14 +0000"
+      "title": "Explain cost of Mindef LCS delays , minister told",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/explain-cost-of-mindef-s-lcs-delays-minister-told",
+      "domain": "freemalaysiatoday.com",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 11 Dec 2026 15:03:03 +0000"
+      "title": "Profiles Of Valor : Guardian Angels Of The Chattanooga Choo Choo",
+      "url": "https://www.chattanoogan.com/2026/12/11/527218/Profiles-Of-Valor-Guardian-Angels-Of.aspx",
+      "domain": "chattanoogan.com",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-      "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 11 Dec 2026 15:02:33 +0000"
+      "title": "Мерц заявил , что ХДС исключает тех , кто связывает себя с правительством АдН",
+      "url": "https://www.unian.net/world/merc-zayavil-chto-hds-isklyuchaet-teh-kto-svyazyvaet-sebya-s-pravitelstvom-adn-13588995.html",
+      "domain": "unian.net",
+      "seendate": "20261212T013000Z"
     },
     {
-      "title": "‘The era of colonial domination is over’ says Ghana’s president",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 11 Dec 2026 14:55:38 +0000"
+      "title": "Don McLean $50M Fortune Faces Family Inheritance Dispute",
+      "url": "https://radaronline.com/p/don-mclean-million-fortune-inheritance-daughter-will/",
+      "domain": "radaronline.com",
+      "seendate": "20261212T013000Z"
+    },
+    {
+      "title": "Ukraine : 25 morts dans des frappes russes à Zaporijjia",
+      "url": "https://africanmanager.com/ukraine-25-morts-dans-des-frappes-russes-a-zaporijjia/",
+      "domain": "africanmanager.com",
+      "seendate": "20261212T013000Z"
+    },
+    {
+      "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+      "url": "https://www.wvgazettemail.com/ap/international/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-an/article_79090ca4-6d9c-5bae-8253-21e6522d786f.html",
+      "domain": "wvgazettemail.com",
+      "seendate": "20261212T013000Z"
     }
   ]
 }
