@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-13T13:47:36.345356+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-14T04:40:49Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 13 Dec 2026 10:38:08 GMT"
+      "title": "China space weapon test raises concerns of future space war",
+      "url": "https://www.thenews.com.pk/latest/1427536-chinas-space-weapon-test-raises-concerns-of-future-space-war",
+      "domain": "thenews.com.pk",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "What we know about the deadly Serbia factory blast",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 13 Dec 2026 06:34:05 GMT"
+      "title": "Tên lửa Sarmat trực chiến ,  chảo lửa  mới tại Ukraine bắt đầu - Ông Putin tuyên bố về khả năng đối đầu quân sự với EU",
+      "url": "https://soha.vn/ten-lua-sarmat-truc-chien-chao-lua-moi-tai-ukraine-bat-dau-ong-putin-tuyen-bo-ve-kha-nang-doi-dau-quan-su-voi-eu-198261213210929362.htm",
+      "domain": "soha.vn",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 13 Dec 2026 00:13:23 GMT"
+      "title": "Houthis blame Saudi forces for deadly prison strike",
+      "url": "http://www.bangladeshsun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
+      "domain": "bangladeshsun.com",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 13 Dec 2026 03:36:30 GMT"
+      "title": "Houthis blame Saudi forces for deadly prison strike",
+      "url": "http://www.orlandoecho.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
+      "domain": "orlandoecho.com",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 13 Dec 2026 11:33:40 GMT"
+      "title": "Houthis blame Saudi forces for deadly prison strike",
+      "url": "http://www.saltlakecitysun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
+      "domain": "saltlakecitysun.com",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Malcolm X: Justice by any means",
-      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 13 Dec 2026 13:33:45 +0000"
+      "title": "Путин : Русия вече разполага с ракетна система „ Сармат  на бойно дежурство",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/440908-putin-rusiya-veche-razpolaga-s-raketna-sistema-sarmat-na-boyno-dezhurstvo",
+      "domain": "investor.bg",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
-      "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 13 Dec 2026 13:10:21 +0000"
+      "title": "путін заявив про постановку ракети « Сармат » на бойове чергування",
+      "url": "https://wz.lviv.ua/news/563509-putin-zaiavyv-pro-postanovku-rakety-sarmat-na-boiove-cherhuvannia",
+      "domain": "wz.lviv.ua",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-      "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 13 Dec 2026 13:04:15 +0000"
+      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to  make a deal  ",
+      "url": "https://www.whec.com/ap-top-news/zelenskyy-warns-partners-against-welcoming-russia-back-as-trump-presses-him-to-make-a-deal/",
+      "domain": "whec.com",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "How war is reshaping business, trade and the economy in Sudan",
-      "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 13 Dec 2026 12:37:55 +0000"
+      "title": "Avvisate i pacifinti che si bevono la storiella che putin vuole la pace : il presidente russo .. ",
+      "url": "https://www.dagospia.com/politica/avvisate-i-pacifinti-si-bevono-storiella-putin-vuole-pace-presidente-497133",
+      "domain": "dagospia.com",
+      "seendate": "20261213T164500Z"
     },
     {
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 13 Dec 2026 12:25:50 +0000"
+      "title": "烏軍收復部分失地 俄軍空襲加劇烏冬季危機",
+      "url": "https://www.epochtimes.com/b5/26/12/13/n14906207.htm",
+      "domain": "epochtimes.com",
+      "seendate": "20261213T164500Z"
+    },
+    {
+      "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
+      "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
+      "domain": "whec.com",
+      "seendate": "20261213T164500Z"
+    },
+    {
+      "title": "بوتين يتحدى أوروبا بعد دخول « سارمات » الخدمة القتالية",
+      "url": "https://www.emaratalyoum.com/politics/news/SOU2VPJKNJFLHOASQL5OED2RVI/",
+      "domain": "emaratalyoum.com",
+      "seendate": "20261213T164500Z"
     }
   ]
 }
