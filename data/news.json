@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:38:54Z",
+  "generatedAt": "2026-12-15T15:42:15Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -16,6 +16,30 @@
       "seendate": "20261214T174500Z"
     },
     {
+      "title": "Putin road to victory runs through the Mar - a - Lago G20",
+      "url": "https://www.businesstimes.com.sg/opinion-features/putins-road-victory-runs-through-mar-lago-g20",
+      "domain": "businesstimes.com.sg",
+      "seendate": "20261215T043000Z"
+    },
+    {
+      "title": "Saudi - led coalition down Houthi ballistic missile aimed at Riyadh as attacks on capital mount",
+      "url": "https://www.hindustantimes.com/world-news/saudiled-coalition-down-houthi-ballistic-missile-aimed-at-riyadh-as-attacks-on-capital-mount-101797303109688.html",
+      "domain": "hindustantimes.com",
+      "seendate": "20261215T043000Z"
+    },
+    {
+      "title": "Σαουδική Αραβία : Ισχυρή έκρηξη στο Ριάντ - Για αναχαίτιση πυραύλου των Χούθι , κάνει λόγο η συμμαχία",
+      "url": "https://www.in.gr/2026/12/15/world/saoudiki-aravia-isxyri-ekriksi-sto-riant-gia-anaxaitisi-pyraylou-ton-xouthi-kanei-logo-i-symmaxia/",
+      "domain": "in.gr",
+      "seendate": "20261215T043000Z"
+    },
+    {
+      "title": "Nga và Ukraine nhất trí ngừng bắn 3 đợt dịp lễ cuối năm",
+      "url": "https://anninhthudo.vn/nga-ukraine-nhat-tri-ngung-ban-3-dot-trong-dip-le-giang-sinh-va-nam-moi-post679369.antd",
+      "domain": "anninhthudo.vn",
+      "seendate": "20261215T043000Z"
+    },
+    {
       "title": "Путин высказался об угрозе ядерной войны",
       "url": "https://lenta.ru/news/2026/12/14/putin-vyskazalsya-ob-ugroze-yadernoy-voyny/",
       "domain": "lenta.ru",
@@ -28,51 +52,27 @@
       "seendate": "20261214T174500Z"
     },
     {
+      "title": "Những điểm chính trong bài phát biểu của Tổng thống Putin tại hội nghị G20",
+      "url": "https://baomoi.com/nhung-diem-chinh-trong-bai-phat-bieu-cua-tong-thong-putin-tai-hoi-nghi-g20-c56758893.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261215T043000Z"
+    },
+    {
+      "title": "Медведчук предрек Европе фатальные последствия в случае войны с РФ",
+      "url": "https://www.vesti.ru/ns/medvedchuk-predrek-evrope-fatalnye-posledstviya-v-sluchae-vojny-s-rf",
+      "domain": "vesti.ru",
+      "seendate": "20261215T043000Z"
+    },
+    {
+      "title": "  미사일 기지 표적   북핵 위험이 더 커  ",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026121517522158060",
+      "domain": "busan.com",
+      "seendate": "20261215T114500Z"
+    },
+    {
       "title": "Kemhan Bekali 45 Jurnalis Keterampilan Bertahan di Daerah Rawan Konflik",
       "url": "https://news.republika.co.id/berita/tq1okn4530000/kemhan-bekali-45-jurnalis-keterampilan-bertahan-di-daerah-rawan-konflik",
       "domain": "news.republika.co.id",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Pide México a Rusia y Ucrania frenar reclutamiento de connacionales para la guerra",
-      "url": "https://www.nvinoticias.com/nacional/pide-mexico-rusia-y-ucrania-frenar-reclutamiento-de-connacionales-para-la-guerra/197499",
-      "domain": "nvinoticias.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Депутат Ивлев : « Сармат » может уничтожить все на территории размером с Францию",
-      "url": "https://vm.ru/news/1382034-deputat-ivlev-sarmat-mozhet-unichtozhit-vse-na-territorii-razmerom-s-franciyu",
-      "domain": "vm.ru",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "Президент США заявил о новой договоренности по перемирию в Украине",
-      "url": "https://mignews.com/news/politic/prezident-ssha-zayavil-o-novoj-dogovorennosti-po-peremiriyu-v-ukraine.html",
-      "domain": "mignews.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "UK PM Burnham tears into Russian President , says  one person who could end  war in Ukraine is  Putin  ",
-      "url": "https://news.webindia123.com/news/Articles/World/20261214/4532746.html",
-      "domain": "news.webindia123.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "  Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
-      "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "G20 Summit 2026 : G20 summit : Xi takes swipe at Trump tariffs , calls for US - China cooperation ; top developments",
-      "url": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seendate": "20261214T174500Z"
-    },
-    {
-      "title": "G20 Zirvesinde açıkladı ! Putinden Ukrayna ile barış için iki şart",
-      "url": "https://www.haberler.com/haberler/g20-zirvesinde-acikladi-putinden-ukrayna-ile-20525405-haberi/",
-      "domain": "haberler.com",
       "seendate": "20261214T174500Z"
     }
   ]
