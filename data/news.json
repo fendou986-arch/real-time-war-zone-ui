@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-16T07:30:03Z",
+  "generatedAt": "2026-12-16T18:16:23Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
-    {
-      "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
-      "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
-      "domain": "nvdaily.com",
-      "seendate": "20261215T153000Z"
-    },
     {
       "title": "Zelenskiy says he would be willing to step down if Russia ends the war",
       "url": "https://www.thehindubusinessline.com/news/world/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/article71820846.ece",
@@ -22,6 +16,18 @@
       "seendate": "20261216T053000Z"
     },
     {
+      "title": "বন্দীবিনিময়ের মধ্যেই ইউক্রেনে রুশ হামলা , নিহত ৮ : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত ) ",
+      "url": "https://www.dailynayadiganta.com/post/europe/1079011",
+      "domain": "dailynayadiganta.com",
+      "seendate": "20261216T073000Z"
+    },
+    {
+      "title": "Raketni napad na Permski kraj u Rusiji , prijavljen požar u fabrici baruta",
+      "url": "https://informer.rs/planeta/vesti/1179127/fabrika-baruta-rusija-perm-napad",
+      "domain": "informer.rs",
+      "seendate": "20261216T073000Z"
+    },
+    {
       "title": "OTSEBLOGI | Zelenskõi : olen valmis ametist lahkuma , kui Venemaa lõpetab sõja",
       "url": "https://www.ohtuleht.ee/1173871/otseblogi-zelenskoi-olen-valmis-ametist-lahkuma-kui-venemaa-lopetab-soja",
       "domain": "ohtuleht.ee",
@@ -32,6 +38,12 @@
       "url": "http://news.cyol.com/gb/news/articles/2026-12/16/content_ZvVwxEtzoW.html",
       "domain": "news.cyol.com",
       "seendate": "20261216T053000Z"
+    },
+    {
+      "title": "LUkraine et la Russie échangent 500 prisonniers de guerre de chaque camp",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-W2XZGI4WNNGAZNR6VBR6KIIBWM/",
+      "domain": "dhnet.be",
+      "seendate": "20261216T073000Z"
     },
     {
       "title": "Ουκρανία : Τουλάχιστον επτά νεκροί μετά από ρωσική πυραυλική επίθεση στο Κίεβο",
@@ -52,27 +64,15 @@
       "seendate": "20261216T053000Z"
     },
     {
+      "title": "Pes Etti !  Savaşı Durdur Görevi Bırakırım  ",
+      "url": "https://beyazgazete.com/haber/2026/12/16/pes-etti-savasi-durdur-gorevi-birakirim-7177664.html",
+      "domain": "beyazgazete.com",
+      "seendate": "20261216T073000Z"
+    },
+    {
       "title": "Gefangenenaustausch und Weihnachtsruhe : Naht das Kriegsende ? ",
       "url": "https://www.stimme.de/politik/welt/politik/ausland/gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende-art-5247165",
       "domain": "stimme.de",
-      "seendate": "20261216T053000Z"
-    },
-    {
-      "title": "Chiến sự Ukraine 16 / 12 : Cuộc chiến khốc liệt dưới tầng hầm ở Dnipropetrovsk",
-      "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-1612-cuoc-chien-khoc-liet-duoi-tang-ham-o-dnipropetrovsk-20261216094005235.htm",
-      "domain": "dantri.com.vn",
-      "seendate": "20261216T053000Z"
-    },
-    {
-      "title": "Sept morts à Kiev , les émissaires de Trump au Bélarus pour un échange de prisonniers",
-      "url": "https://www.martinique.franceantilles.fr/actualite/international/sept-morts-a-kiev-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-1103213.php",
-      "domain": "martinique.franceantilles.fr",
-      "seendate": "20261216T053000Z"
-    },
-    {
-      "title": "Ракетные комплексы « Ярс » вышли на боевое патрулирование в Сибири",
-      "url": "https://life.ru/p/yarsovo-pole-strategicheskie-raketchiki-vyshli-na-boevoe-patrulirovanie-v-sibiri",
-      "domain": "life.ru",
       "seendate": "20261216T053000Z"
     }
   ]
