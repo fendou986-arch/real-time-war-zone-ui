@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-17T12:45:06.759518+00:00",
+  "generatedAt": "2026-12-17T18:05:40.832974+00:00",
   "source": "rss",
   "stale": false,
   "articles": [
-    {
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 17 Dec 2026 12:13:04 GMT"
-    },
-    {
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 17 Dec 2026 10:59:20 GMT"
-    },
     {
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -22,46 +10,58 @@
       "seendate": "Thu, 17 Dec 2026 11:20:14 GMT"
     },
     {
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "domain": "BBC",
-      "seendate": "Thu, 17 Dec 2026 06:22:05 GMT"
+      "seendate": "Thu, 17 Dec 2026 15:55:52 GMT"
     },
     {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "domain": "BBC",
-      "seendate": "Thu, 17 Dec 2026 10:58:14 GMT"
+      "seendate": "Thu, 17 Dec 2026 14:55:05 GMT"
     },
     {
-      "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-      "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 12:25:37 +0000"
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 17 Dec 2026 14:03:48 GMT"
     },
     {
-      "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-      "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 12:23:30 +0000"
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 17 Dec 2026 15:54:00 GMT"
     },
     {
-      "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-      "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 12:20:40 +0000"
+      "seendate": "Thu, 17 Dec 2026 17:37:09 +0000"
     },
     {
-      "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-      "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+      "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 11:56:50 +0000"
+      "seendate": "Thu, 17 Dec 2026 16:51:48 +0000"
     },
     {
-      "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-      "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+      "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 11:44:57 +0000"
+      "seendate": "Thu, 17 Dec 2026 16:50:34 +0000"
+    },
+    {
+      "title": "Landslide in Peru’s Andean region kills at least 13",
+      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 17 Dec 2026 16:43:08 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 17 Dec 2026 16:42:17 +0000"
     }
   ]
 }
