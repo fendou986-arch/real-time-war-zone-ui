@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-17T00:15:32.548106+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-17T06:00:08Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 16 Dec 2026 20:46:34 GMT"
+      "title": "বন্দীবিনিময়ের মধ্যেই ইউক্রেনে রুশ হামলা , নিহত ৮ : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত ) ",
+      "url": "https://www.dailynayadiganta.com/post/europe/1079011",
+      "domain": "dailynayadiganta.com",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 16 Dec 2026 14:22:58 GMT"
+      "title": "Raketni napad na Permski kraj u Rusiji , prijavljen požar u fabrici baruta",
+      "url": "https://informer.rs/planeta/vesti/1179127/fabrika-baruta-rusija-perm-napad",
+      "domain": "informer.rs",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 16 Dec 2026 21:50:42 GMT"
+      "title": "LUkraine et la Russie échangent 500 prisonniers de guerre de chaque camp",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/15/lukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-W2XZGI4WNNGAZNR6VBR6KIIBWM/",
+      "domain": "dhnet.be",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 16 Dec 2026 14:21:56 GMT"
+      "title": "Τζιμπουτί : Δεξαμενόπλοιο δέχτηκε επίθεση και βυθίστηκε - Αγνοούνται τέσσερις ναυτικοί",
+      "url": "https://www.skai.gr/news/world/tzimpouti-deksamenoploio-dextike-epithesi-kai-vythistike-agnoountai-tesseris-naytikoi",
+      "domain": "skai.gr",
+      "seendate": "20261216T211500Z"
     },
     {
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 16 Dec 2026 19:26:16 GMT"
+      "title": "Pes Etti !  Savaşı Durdur Görevi Bırakırım  ",
+      "url": "https://beyazgazete.com/haber/2026/12/16/pes-etti-savasi-durdur-gorevi-birakirim-7177664.html",
+      "domain": "beyazgazete.com",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "Another miserable night in Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 00:07:52 +0000"
+      "title": "Witkoff , Kushner oversee Russia - Ukraine prisoner exchange in Belarus",
+      "url": "https://www.oann.com/newsroom/witkoff-kushner-oversee-russia-ukraine-prisoner-exchange-in-belarus/",
+      "domain": "oann.com",
+      "seendate": "20261216T211500Z"
     },
     {
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 17 Dec 2026 00:00:00 +0000"
+      "title": "РВСН довели долю современных ракетных комплексов до 92 % :: Новости дня / ВЗГЛЯД",
+      "url": "https://vz.ru/news/2026/12/16/1489600.html",
+      "domain": "vz.ru",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
-      "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 16 Dec 2026 23:58:38 +0000"
+      "title": "植物大战僵尸装备版官方正版下载 - 植物大战僵尸装备版官方正版免费下载 _ 3DM手游",
+      "url": "https://shouyou.3dmgame.com/android/580370.html",
+      "domain": "shouyou.3dmgame.com",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 16 Dec 2026 23:57:32 +0000"
+      "title": "Зеленски е готов да подаде оставка , ако това ще сложи край на войната",
+      "url": "https://frognews.bg/novini/zelenski-gotov-podade-ostavka-ako-tova-shte-sloji-krai-voinata.html",
+      "domain": "frognews.bg",
+      "seendate": "20261216T073000Z"
     },
     {
-      "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 16 Dec 2026 23:52:44 +0000"
+      "title": "Володимир Зеленський пояснив , чому Дональд Трамп підтримує Путіна",
+      "url": "https://www.unian.ua/world/volodimir-zelenskiy-poyasniv-chomu-donald-tramp-pidtrimuye-putina-13593732.html",
+      "domain": "unian.ua",
+      "seendate": "20261216T211500Z"
+    },
+    {
+      "title": "РВСН увеличили долю современных ракетных комплексов",
+      "url": "https://lenta.ru/news/2026/12/16/rvsn-uvelichili-dolyu-sovremennyh-raketnyh-kompleksov/",
+      "domain": "lenta.ru",
+      "seendate": "20261216T073000Z"
+    },
+    {
+      "title": "Зеленски е готов да напусне в замяна на мир , атаки бавят украинската балистична ракета",
+      "url": "https://www.investor.bg/a/593-sigurnost-i-otbrana/441044-zelenski-e-gotov-da-napusne-v-zamyana-na-mir-ataki-bavyat-ukrainskata-balistichna-raketa",
+      "domain": "investor.bg",
+      "seendate": "20261216T073000Z"
     }
   ]
 }
