@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-18T06:45:59Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-18T13:27:20.040193+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
-      "domain": "naturalnews.com",
-      "seendate": "20261217T100000Z"
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Fri, 18 Dec 2026 10:44:25 GMT"
     },
     {
-      "title": "Direkt – Kriget i Ukraina – Rutte i möte med Zelenskyj",
-      "url": "https://www.dn.se/direkt/ukraina/2026-12-17/rutte-i-mote-med-zelenskyj/",
-      "domain": "dn.se",
-      "seendate": "20261217T100000Z"
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Fri, 18 Dec 2026 13:12:29 GMT"
     },
     {
-      "title": "Сана подверглась бомбардировкам ВВС Саудовской Аравии",
-      "url": "https://vestikavkaza.ru/news/sana-podverglas-bombardirovkam-vvs-saudovskoj-aravii.html",
-      "domain": "vestikavkaza.ru",
-      "seendate": "20261217T100000Z"
+      "title": "German states back commission to assess possible AfD ban",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Fri, 18 Dec 2026 12:44:35 GMT"
     },
     {
-      "title": "UN chief voices concern over possible spillover of Sudan war",
-      "url": "https://news.webindia123.com/news/Articles/World/20261217/4533993.html",
-      "domain": "news.webindia123.com",
-      "seendate": "20261217T100000Z"
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Fri, 18 Dec 2026 08:22:27 GMT"
     },
     {
-      "title": "India History : जिस साम्राज्य को मुगल नहीं जीत सके , उसने असम पर 600 साल किया राज , अहोम साम्राज्य का इतिहास",
-      "url": "https://navbharattimes.indiatimes.com/education/education-news/ahom-dynasty-assam-kingdom-rule-mughal-war-history-notes-in-hindi/articleshow/136559099.cms",
-      "domain": "navbharattimes.indiatimes.com",
-      "seendate": "20261217T100000Z"
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Fri, 18 Dec 2026 13:07:59 GMT"
     },
     {
-      "title": "합참의장 후보자  12 · 3 계엄은 내란 … 위법 명령 거부할 것  ",
-      "url": "https://biz.chosun.com/policy/politics/2026/12/17/NEQQW3W3Y5EEJLJHNVEW5JHAGQ/",
-      "domain": "biz.chosun.com",
-      "seendate": "20261217T100000Z"
+      "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+      "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Fri, 18 Dec 2026 12:31:23 +0000"
     },
     {
-      "title": "Лукашенко предупредил , что третья мировая война станет последней",
-      "url": "https://life.ru/p/poslednyaya-voyna-na-zemle-lukashenko-sdelal-trevozhnyy-prognoz",
-      "domain": "life.ru",
-      "seendate": "20261217T100000Z"
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Fri, 18 Dec 2026 12:30:46 +0000"
     },
     {
-      "title": "伊朗扩大袭船范围 沙特装运韧性对冲溢价 _ 期市动态 _ 期货 _ 中金在线",
-      "url": "http://futures.cnfol.com/qishidongtai/20261217/32449109.shtml",
-      "domain": "futures.cnfol.com",
-      "seendate": "20261217T100000Z"
+      "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+      "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Fri, 18 Dec 2026 12:17:57 +0000"
     },
     {
-      "title": "Лукашенко призвает сделать решающий шаг в урегулировании на Украине",
-      "url": "https://aif.ru/politics/lukashenko-prizvaet-sdelat-reshayushchiy-shag-v-uregulirovanii-na-ukraine",
-      "domain": "aif.ru",
-      "seendate": "20261217T100000Z"
+      "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+      "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Fri, 18 Dec 2026 12:07:17 +0000"
     },
     {
-      "title": "A ONU ou a barbárie",
-      "url": "https://www.correiobraziliense.com.br/opiniao/2026/12/7555647-a-onu-ou-a-barbarie.html",
-      "domain": "correiobraziliense.com.br",
-      "seendate": "20261217T100000Z"
-    },
-    {
-      "title": "Germany Greenlights Elbit Missiles And German Production Line In Potential €7 Billion Deal",
-      "url": "https://www.i24news.tv/en/news/israel/defense/artc-germany-greenlights-elbit-missiles-and-german-production-line-in-potential-7-billion-deal",
-      "domain": "i24news.tv",
-      "seendate": "20261217T100000Z"
-    },
-    {
-      "title": "Сикорский предостерег Киев от операций против России в третьих странах :: Новости дня / ВЗГЛЯД",
-      "url": "https://vz.ru/news/2026/12/17/1490260.html",
-      "domain": "vz.ru",
-      "seendate": "20261217T100000Z"
+      "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+      "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Fri, 18 Dec 2026 12:06:21 +0000"
     }
   ]
 }
