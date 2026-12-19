@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:21:35Z",
+  "generatedAt": "2026-12-19T12:38:19Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -8,6 +8,12 @@
       "url": "https://baijiahao.baidu.com/s?id=1884919100567204220",
       "domain": "baijiahao.baidu.com",
       "seendate": "20261219T010000Z"
+    },
+    {
+      "title": "ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর",
+      "url": "https://www.mzamin.com/article/71667",
+      "domain": "mzamin.com",
+      "seendate": "20261219T083000Z"
     },
     {
       "title": "미 · 중  스타워즈  시대 개막 … 中 , 우주서 자국 탄도미사일 요격 실험｜동아일보",
@@ -20,6 +26,12 @@
       "url": "https://www.haberler.com/guncel/iran-destekli-husiler-sana-ve-hudeyde-limani-ni-20540582-haberi/",
       "domain": "haberler.com",
       "seendate": "20261219T010000Z"
+    },
+    {
+      "title": "Zelenskiyden lü müzakere açıklaması ! Yeni görşmeler için tarih verdi",
+      "url": "https://www.cnnturk.com/dunya/zelenskiyden-uclu-muzakere-aciklamasi-yeni-gorusmeler-icin-tarih-verdi-3509186",
+      "domain": "cnnturk.com",
+      "seendate": "20261219T083000Z"
     },
     {
       "title": "Trump : AS Perlu Rancangan Undang - undang Pertahanan untuk Selesaikan Tugas terkait Iran",
@@ -58,22 +70,10 @@
       "seendate": "20261219T010000Z"
     },
     {
-      "title": " « Уже пересекли красную линию »: в Германии предрекли расширение войны в 2027 году",
-      "url": "https://news.mail.ru/society/73534991/",
-      "domain": "news.mail.ru",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "Toàn quốc kháng chiến : Sức mạnh đoàn kết làm nên lịch sử",
-      "url": "https://kienthuc.net.vn/toan-quoc-khang-chien-suc-manh-doan-ket-lam-nen-lich-su-post1654132.html",
-      "domain": "kienthuc.net.vn",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "Rodolfo le reveló a Karen el origen de su conflicto con Anitta :  Me carga la victimización  ",
-      "url": "https://www.chilevision.cl/programas/gran-hermano/rodolfo-le-revelo-a-karen-el-origen-de-su-conflicto-con-anitta-me-carga-la-victimizacion/",
-      "domain": "chilevision.cl",
-      "seendate": "20261219T010000Z"
+      "title": "Η διαμάχη γύρω από τον Καποδίστρια στη σημερινή Ελλάδα",
+      "url": "https://www.capital.gr/arthra/4036552/i-diamaxi-guro-apo-ton-kapodistria-sti-simerini-ellada/",
+      "domain": "capital.gr",
+      "seendate": "20261219T083000Z"
     }
   ]
 }
