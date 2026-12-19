@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-19T01:14:58.696685+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-19T06:21:35Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 18 Dec 2026 23:54:54 GMT"
+      "title": "快观察｜军费暴涨54 %， 涉及核潜艇 ， 日本新版  安保三文件  暴露了啥",
+      "url": "https://baijiahao.baidu.com/s?id=1884919100567204220",
+      "domain": "baijiahao.baidu.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sat, 19 Dec 2026 00:12:39 GMT"
+      "title": "미 · 중  스타워즈  시대 개막 … 中 , 우주서 자국 탄도미사일 요격 실험｜동아일보",
+      "url": "https://www.donga.com/news/Inter/article/all/20261219/135229734/1",
+      "domain": "donga.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 18 Dec 2026 21:45:15 GMT"
+      "title": "İran destekli Husiler , Sana ve Hudeyde Limanı  nı vurduğunu iddia etti",
+      "url": "https://www.haberler.com/guncel/iran-destekli-husiler-sana-ve-hudeyde-limani-ni-20540582-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 18 Dec 2026 19:55:02 GMT"
+      "title": "Trump : AS Perlu Rancangan Undang - undang Pertahanan untuk Selesaikan Tugas terkait Iran",
+      "url": "https://international.sindonews.com/read/1785047/42/trump-as-perlu-rancangan-undang-undang-pertahanan-untuk-selesaikan-tugas-terkait-iran-1797635530",
+      "domain": "international.sindonews.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sat, 19 Dec 2026 00:33:50 GMT"
+      "title": "Η Κολομβία ζητά τη βοήθεια της Ουκρανίας για την ανάπτυξη ασπίδας κατά των drones",
+      "url": "https://www.in.gr/2026/12/19/world/i-kolomvia-zita-ti-voitheia-tis-oukranias-gia-tin-anaptyksi-aspidas-kata-ton-drones/",
+      "domain": "in.gr",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sat, 19 Dec 2026 00:43:17 +0000"
+      "title": "World News : Zelenskiy presses for more US support",
+      "url": "https://www.gdnonline.com:443/Details/1416276",
+      "domain": "gdnonline.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sat, 19 Dec 2026 00:22:17 +0000"
+      "title": "  Bibles , babies , borders and bullet : Hegseth campaign - style speech at AmericaFest",
+      "url": "https://www.ksat.com/news/politics/2026/12/18/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/",
+      "domain": "ksat.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sat, 19 Dec 2026 00:00:00 +0000"
+      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+      "domain": "thejakartapost.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Canada’s commitment to international law stops at Palestine",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 18 Dec 2026 23:55:31 +0000"
+      "title": "Lebanon peacekeepers to continue missions during 2027 drawdown : UN Security Council",
+      "url": "https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326",
+      "domain": "channelnewsasia.com",
+      "seendate": "20261219T010000Z"
     },
     {
-      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 18 Dec 2026 23:54:45 +0000"
+      "title": " « Уже пересекли красную линию »: в Германии предрекли расширение войны в 2027 году",
+      "url": "https://news.mail.ru/society/73534991/",
+      "domain": "news.mail.ru",
+      "seendate": "20261219T010000Z"
+    },
+    {
+      "title": "Toàn quốc kháng chiến : Sức mạnh đoàn kết làm nên lịch sử",
+      "url": "https://kienthuc.net.vn/toan-quoc-khang-chien-suc-manh-doan-ket-lam-nen-lich-su-post1654132.html",
+      "domain": "kienthuc.net.vn",
+      "seendate": "20261219T010000Z"
+    },
+    {
+      "title": "Rodolfo le reveló a Karen el origen de su conflicto con Anitta :  Me carga la victimización  ",
+      "url": "https://www.chilevision.cl/programas/gran-hermano/rodolfo-le-revelo-a-karen-el-origen-de-su-conflicto-con-anitta-me-carga-la-victimizacion/",
+      "domain": "chilevision.cl",
+      "seendate": "20261219T010000Z"
     }
   ]
 }
