@@ -1,31 +1,13 @@
 {
-  "generatedAt": "2026-12-19T23:12:32Z",
+  "generatedAt": "2026-12-20T01:58:37Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
-    {
-      "title": "快观察｜军费暴涨54 %， 涉及核潜艇 ， 日本新版  安保三文件  暴露了啥",
-      "url": "https://baijiahao.baidu.com/s?id=1884919100567204220",
-      "domain": "baijiahao.baidu.com",
-      "seendate": "20261219T010000Z"
-    },
     {
       "title": "ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর",
       "url": "https://www.mzamin.com/article/71667",
       "domain": "mzamin.com",
       "seendate": "20261219T083000Z"
-    },
-    {
-      "title": "미 · 중  스타워즈  시대 개막 … 中 , 우주서 자국 탄도미사일 요격 실험｜동아일보",
-      "url": "https://www.donga.com/news/Inter/article/all/20261219/135229734/1",
-      "domain": "donga.com",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "İran destekli Husiler , Sana ve Hudeyde Limanı  nı vurduğunu iddia etti",
-      "url": "https://www.haberler.com/guncel/iran-destekli-husiler-sana-ve-hudeyde-limani-ni-20540582-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261219T010000Z"
     },
     {
       "title": "Zelenskiyden lü müzakere açıklaması ! Yeni görşmeler için tarih verdi",
@@ -34,45 +16,63 @@
       "seendate": "20261219T083000Z"
     },
     {
-      "title": "Trump : AS Perlu Rancangan Undang - undang Pertahanan untuk Selesaikan Tugas terkait Iran",
-      "url": "https://international.sindonews.com/read/1785047/42/trump-as-perlu-rancangan-undang-undang-pertahanan-untuk-selesaikan-tugas-terkait-iran-1797635530",
-      "domain": "international.sindonews.com",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "Η Κολομβία ζητά τη βοήθεια της Ουκρανίας για την ανάπτυξη ασπίδας κατά των drones",
-      "url": "https://www.in.gr/2026/12/19/world/i-kolomvia-zita-ti-voitheia-tis-oukranias-gia-tin-anaptyksi-aspidas-kata-ton-drones/",
-      "domain": "in.gr",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "World News : Zelenskiy presses for more US support",
-      "url": "https://www.gdnonline.com:443/Details/1416276",
-      "domain": "gdnonline.com",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "  Bibles , babies , borders and bullet : Hegseth campaign - style speech at AmericaFest",
-      "url": "https://www.ksat.com/news/politics/2026/12/18/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/",
-      "domain": "ksat.com",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
-      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
-      "domain": "thejakartapost.com",
-      "seendate": "20261219T010000Z"
-    },
-    {
-      "title": "Lebanon peacekeepers to continue missions during 2027 drawdown : UN Security Council",
-      "url": "https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326",
-      "domain": "channelnewsasia.com",
-      "seendate": "20261219T010000Z"
-    },
-    {
       "title": "Η διαμάχη γύρω από τον Καποδίστρια στη σημερινή Ελλάδα",
       "url": "https://www.capital.gr/arthra/4036552/i-diamaxi-guro-apo-ton-kapodistria-sti-simerini-ellada/",
       "domain": "capital.gr",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "Саміт G20 , загравання команди Трампа до Путіна - інтерв  ю із Катериною Лісовою",
+      "url": "https://24tv.ua/samit-g20-zagravannya-komandi-trampa-do-putina-intervyu-iz-katerinoyu_n3228564",
+      "domain": "24tv.ua",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "無人機作戰 「 立體高低配 」 軍方規劃高階打擊機改用微型噴射引擎",
+      "url": "https://def.ltn.com.tw/article/breakingnews/5677907",
+      "domain": "def.ltn.com.tw",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "El Banco de España mejora su previsión de inflación , pero empeora la de déficit , deuda pública y paro",
+      "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
+      "domain": "diariovasco.com",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "ಮಾನವ - ವನ್ಯಜೀವಿ ಸಂಘರ್ಷ : ಕಾಡಂಚಿನ ಕೃಷಿಕರಿಗೆ ಸಂಕಷ್ಟ | Udayavani - Latest Kannada News , Udayavani Newspaper",
+      "url": "https://udayavani.com/udupi-news/human-wildlife-conflict-hardships-for-farmers-living-near-the-forest-edge-435113",
+      "domain": "udayavani.com",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "Editorial : ಮಾನವ - ವನ್ಯಜೀವಿ ಸಂಘರ್ಷ : ವೈಜ್ಞಾನಿಕ ಪರಿಹಾರ ಅಗತ್ಯ | Udayavani - Latest Kannada News , Udayavani Newspaper",
+      "url": "https://udayavani.com/editorial/human-wildlife-conflict-a-scientific-solution-is-needed-703492",
+      "domain": "udayavani.com",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "کاخ سفید فروش « شش میلیارد دلار » تسلیحات به اسرائیل را تأیید کرده است",
+      "url": "https://www.radiofarda.com/a/33923959.html",
+      "domain": "radiofarda.com",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "Schröder obustavlja rad u nadzoru ruskog lanca supermarketa",
+      "url": "https://www.dw.com/hr/biv%C5%A1i-njema%C4%8Dki-kancelar-prijeteljstvo-s-putinom-ili-eu-sankcije/a-80263471",
+      "domain": "dw.com",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "  Savijenog repa si došao da se izvinjavaš : Štimac udario na Stevandića zbog susreta sa Čupićem",
+      "url": "https://naslovi.net/2026-12-19/nova/savijenog-repa-si-dosao-da-se-izvinjavas-stimac-udario-na-stevandica-zbog-susreta-sa-cupicem/42761683",
+      "domain": "naslovi.net",
+      "seendate": "20261219T083000Z"
+    },
+    {
+      "title": "ದಿನದ ಹಾದಿಗೆ ಅರಿವಿನ ದೀವಿಗೆ : ಅತೃಪ್ತಿಯೂ ಪ್ರಗತಿಗೆ ಮೆಟ್ಟಿಲು | Udayavani - Latest Kannada News , Udayavani Newspaper",
+      "url": "https://udayavani.com/special/lamp-of-awareness-for-the-days-journey-dissatisfaction-too-is-a-stepping-stone-to-progress-241495",
+      "domain": "udayavani.com",
       "seendate": "20261219T083000Z"
     }
   ]
