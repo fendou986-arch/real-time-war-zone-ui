@@ -1,13 +1,43 @@
 {
-  "generatedAt": "2026-12-20T17:59:07Z",
+  "generatedAt": "2026-12-20T21:17:09Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
+    {
+      "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
+      "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
+      "domain": "livemint.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Müharibəyə hazırlaşın ! - NATO - dan çağırış",
+      "url": "https://www.adalet.az/az/posts/detail/muharibeye-hazirlasin-nato-dan-cagiris-1797780150",
+      "domain": "adalet.az",
+      "seendate": "20261220T174500Z"
+    },
     {
       "title": "Tên lửa Sarmat và cạnh tranh hạt nhân Nga , Mỹ , Trung",
       "url": "http://vov.vn/the-gioi/quan-sat/ten-lua-sarmat-va-cuoc-canh-tranh-ran-de-hat-nhan-nga-my-trung-post1360066.vov",
       "domain": "vov.vn",
       "seendate": "20261220T121500Z"
+    },
+    {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+      "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
+      "domain": "wral.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
+      "url": "http://www.dailyadvance.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_f0652fad-d1fd-5f7d-b3ec-ee3c87b52ee9.html",
+      "domain": "dailyadvance.com",
+      "seendate": "20261220T174500Z"
     },
     {
       "title": "РЛС Холм впервые продемонстрировали в России – каковы характеристики системы против дронов",
@@ -16,64 +46,34 @@
       "seendate": "20261220T121500Z"
     },
     {
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
+      "domain": "dailyadvance.com",
+      "seendate": "20261220T174500Z"
+    },
+    {
       "title": "Zelenskiy , Rusyanın son haftada 25 füze ve 2 bin 200  e yakın İHA kullandığını bildirdi",
       "url": "https://www.haberler.com/guncel/zelenskiy-rusya-nin-son-haftada-25-fuze-ve-2-bin-20544115-haberi/",
       "domain": "haberler.com",
       "seendate": "20261220T121500Z"
     },
     {
-      "title": "العراق وبلجيكا .. جغرافيا الحروب التي تتقاطع فيها القوى المتنافسة",
-      "url": "https://annabaa.org/arabic/reports/48367",
-      "domain": "annabaa.org",
-      "seendate": "20261220T121500Z"
+      "title": "IISS raporunda dikkat çeken Türkiye vurgusu ! Etkin bir bölgesel g",
+      "url": "https://www.turkiyegazetesi.com.tr/dunya/iiss-raporunda-dikkat-ceken-turkiye-vurgusu-etkin-bir-bolgesel-guc-1837175",
+      "domain": "turkiyegazetesi.com.tr",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": "Defense bill fails to advance despite a six - decade streak of passage in Congress",
-      "url": "https://www.clickondetroit.com/news/politics/2026/12/20/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/",
-      "domain": "clickondetroit.com",
-      "seendate": "20261220T121500Z"
+      "title": "Daily Express : Британцы вызвали полицию из - за мнимого вторжения войск РФ",
+      "url": "https://life.ru/p/nachalos-britantsy-nalozhili-v-shtany-uvidev-russkuyu-armiyu-u-sebya-pod-bokom",
+      "domain": "life.ru",
+      "seendate": "20261220T174500Z"
     },
     {
-      "title": " „ Niemals Vance : US - Vizepräsident von jungen Republikanern ausgebuht",
-      "url": "https://www.berliner-zeitung.de:443/article/niemals-vance-jd-vance-von-jungen-republikanern-ausgebuht-10720719",
-      "domain": "berliner-zeitung.de",
-      "seendate": "20261220T121500Z"
-    },
-    {
-      "title": "Турция испытывает уникальную ракету F1 с гибридным двигателем",
-      "url": "https://rg.ru/2026/12/20/turciia-ispytyvaet-unikalnuiu-raketu-f1-s-gibridnym-dvigatelem.html",
-      "domain": "rg.ru",
-      "seendate": "20261220T121500Z"
-    },
-    {
-      "title": "Турция заявила об испытаниях первой в мире ракеты с гибридным двигателем",
-      "url": "https://aif.ru/society/army/turciya-zayavila-ob-ispytaniyah-pervoy-v-mire-rakety-s-gibridnym-dvigatelem",
-      "domain": "aif.ru",
-      "seendate": "20261220T121500Z"
-    },
-    {
-      "title": "روبيو عن نزاع روسيا وأوكرانيا : لا تزال هناك فجوة بين الطرفين | العالم",
-      "url": "https://www.ammonnews.net/article/1053879",
-      "domain": "ammonnews.net",
-      "seendate": "20261220T121500Z"
-    },
-    {
-      "title": "Отключения электричества , мошеннические схемы , обстрелы – что происходит на ВОТ",
-      "url": "https://24tv.ua/ru/otkljuchenija-jelektrichestva-moshennicheskie-shemy-obstrely-chto-proishodit-na-vot_n3229510",
-      "domain": "24tv.ua",
-      "seendate": "20261220T121500Z"
-    },
-    {
-      "title": "در پی درگیری میان نیروهای امنیتی بنگلادیش و هواداران شیخ حسینه هفت نفر کشته شدند",
-      "url": "https://www.khaama.com/persian/archives/179450",
-      "domain": "khaama.com",
-      "seendate": "20261220T121500Z"
-    },
-    {
-      "title": "حماية الذاكرة الوطنية",
-      "url": "https://www.hespress.com/%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-1858620.html",
-      "domain": "hespress.com",
-      "seendate": "20261220T121500Z"
+      "title": "Understanding India through battlefields - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/books/understanding-india-through-battlefields/article71644541.ece",
+      "domain": "thehindubusinessline.com",
+      "seendate": "20261220T174500Z"
     }
   ]
 }
