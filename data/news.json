@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-20T01:58:37Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-20T07:44:36.559808+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "ইসরাইলের কাছে ৬০০ কোটি ডলারের অস্ত্র বিক্রির খবরে ক্ষুব্ধ মার্কিন সিনেটর",
-      "url": "https://www.mzamin.com/article/71667",
-      "domain": "mzamin.com",
-      "seendate": "20261219T083000Z"
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 20 Dec 2026 05:48:41 GMT"
     },
     {
-      "title": "Zelenskiyden lü müzakere açıklaması ! Yeni görşmeler için tarih verdi",
-      "url": "https://www.cnnturk.com/dunya/zelenskiyden-uclu-muzakere-aciklamasi-yeni-gorusmeler-icin-tarih-verdi-3509186",
-      "domain": "cnnturk.com",
-      "seendate": "20261219T083000Z"
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 20 Dec 2026 02:00:53 GMT"
     },
     {
-      "title": "Η διαμάχη γύρω από τον Καποδίστρια στη σημερινή Ελλάδα",
-      "url": "https://www.capital.gr/arthra/4036552/i-diamaxi-guro-apo-ton-kapodistria-sti-simerini-ellada/",
-      "domain": "capital.gr",
-      "seendate": "20261219T083000Z"
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 20 Dec 2026 05:26:43 GMT"
     },
     {
-      "title": "Саміт G20 , загравання команди Трампа до Путіна - інтерв  ю із Катериною Лісовою",
-      "url": "https://24tv.ua/samit-g20-zagravannya-komandi-trampa-do-putina-intervyu-iz-katerinoyu_n3228564",
-      "domain": "24tv.ua",
-      "seendate": "20261219T083000Z"
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 20 Dec 2026 04:15:07 GMT"
     },
     {
-      "title": "無人機作戰 「 立體高低配 」 軍方規劃高階打擊機改用微型噴射引擎",
-      "url": "https://def.ltn.com.tw/article/breakingnews/5677907",
-      "domain": "def.ltn.com.tw",
-      "seendate": "20261219T083000Z"
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 19 Dec 2026 19:12:38 GMT"
     },
     {
-      "title": "El Banco de España mejora su previsión de inflación , pero empeora la de déficit , deuda pública y paro",
-      "url": "https://www.diariovasco.com/economia/banco-espana-mejora-prevision-inflacion-empeora-deficit-20261218120108-ntrc.html",
-      "domain": "diariovasco.com",
-      "seendate": "20261219T083000Z"
+      "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 20 Dec 2026 06:59:54 +0000"
     },
     {
-      "title": "ಮಾನವ - ವನ್ಯಜೀವಿ ಸಂಘರ್ಷ : ಕಾಡಂಚಿನ ಕೃಷಿಕರಿಗೆ ಸಂಕಷ್ಟ | Udayavani - Latest Kannada News , Udayavani Newspaper",
-      "url": "https://udayavani.com/udupi-news/human-wildlife-conflict-hardships-for-farmers-living-near-the-forest-edge-435113",
-      "domain": "udayavani.com",
-      "seendate": "20261219T083000Z"
+      "title": "Africa is not poor, but much of its wealth goes uncounted",
+      "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 20 Dec 2026 06:58:01 +0000"
     },
     {
-      "title": "Editorial : ಮಾನವ - ವನ್ಯಜೀವಿ ಸಂಘರ್ಷ : ವೈಜ್ಞಾನಿಕ ಪರಿಹಾರ ಅಗತ್ಯ | Udayavani - Latest Kannada News , Udayavani Newspaper",
-      "url": "https://udayavani.com/editorial/human-wildlife-conflict-a-scientific-solution-is-needed-703492",
-      "domain": "udayavani.com",
-      "seendate": "20261219T083000Z"
+      "title": "Mexico’s Zapatistas join march for the country’s disappeared",
+      "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 20 Dec 2026 06:57:25 +0000"
     },
     {
-      "title": "کاخ سفید فروش « شش میلیارد دلار » تسلیحات به اسرائیل را تأیید کرده است",
-      "url": "https://www.radiofarda.com/a/33923959.html",
-      "domain": "radiofarda.com",
-      "seendate": "20261219T083000Z"
+      "title": "Heavy rain triggers powerful mudslide in Ecuador",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 20 Dec 2026 06:26:42 +0000"
     },
     {
-      "title": "Schröder obustavlja rad u nadzoru ruskog lanca supermarketa",
-      "url": "https://www.dw.com/hr/biv%C5%A1i-njema%C4%8Dki-kancelar-prijeteljstvo-s-putinom-ili-eu-sankcije/a-80263471",
-      "domain": "dw.com",
-      "seendate": "20261219T083000Z"
-    },
-    {
-      "title": "  Savijenog repa si došao da se izvinjavaš : Štimac udario na Stevandića zbog susreta sa Čupićem",
-      "url": "https://naslovi.net/2026-12-19/nova/savijenog-repa-si-dosao-da-se-izvinjavas-stimac-udario-na-stevandica-zbog-susreta-sa-cupicem/42761683",
-      "domain": "naslovi.net",
-      "seendate": "20261219T083000Z"
-    },
-    {
-      "title": "ದಿನದ ಹಾದಿಗೆ ಅರಿವಿನ ದೀವಿಗೆ : ಅತೃಪ್ತಿಯೂ ಪ್ರಗತಿಗೆ ಮೆಟ್ಟಿಲು | Udayavani - Latest Kannada News , Udayavani Newspaper",
-      "url": "https://udayavani.com/special/lamp-of-awareness-for-the-days-journey-dissatisfaction-too-is-a-stepping-stone-to-progress-241495",
-      "domain": "udayavani.com",
-      "seendate": "20261219T083000Z"
+      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 20 Dec 2026 05:44:55 +0000"
     }
   ]
 }
