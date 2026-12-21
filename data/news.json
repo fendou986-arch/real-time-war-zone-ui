@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-21T06:06:13Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-21T14:58:10.740681+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm",
-      "url": "https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html",
-      "domain": "livemint.com",
-      "seendate": "20261220T174500Z"
+      "title": "China threatens measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Mon, 21 Dec 2026 14:30:59 GMT"
     },
     {
-      "title": "Müharibəyə hazırlaşın ! - NATO - dan çağırış",
-      "url": "https://www.adalet.az/az/posts/detail/muharibeye-hazirlasin-nato-dan-cagiris-1797780150",
-      "domain": "adalet.az",
-      "seendate": "20261220T174500Z"
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Mon, 21 Dec 2026 13:26:08 GMT"
     },
     {
-      "title": "Tên lửa Sarmat và cạnh tranh hạt nhân Nga , Mỹ , Trung",
-      "url": "http://vov.vn/the-gioi/quan-sat/ten-lua-sarmat-va-cuoc-canh-tranh-ran-de-hat-nhan-nga-my-trung-post1360066.vov",
-      "domain": "vov.vn",
-      "seendate": "20261220T121500Z"
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Mon, 21 Dec 2026 13:08:30 GMT"
     },
     {
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
-      "url": "https://www.wral.com/news/ap/1c181-russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
-      "domain": "wral.com",
-      "seendate": "20261220T174500Z"
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Mon, 21 Dec 2026 09:41:29 GMT"
     },
     {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
-      "domain": "wral.com",
-      "seendate": "20261220T174500Z"
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Mon, 21 Dec 2026 00:12:22 GMT"
     },
     {
-      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea Kerch Bridge with 200 drones and missiles",
-      "url": "http://www.dailyadvance.com/news/world/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and/article_f0652fad-d1fd-5f7d-b3ec-ee3c87b52ee9.html",
-      "domain": "dailyadvance.com",
-      "seendate": "20261220T174500Z"
+      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Mon, 21 Dec 2026 14:34:22 +0000"
     },
     {
-      "title": "РЛС Холм впервые продемонстрировали в России – каковы характеристики системы против дронов",
-      "url": "https://24tv.ua/military/ru/rls-holm-vpervye-prodemonstrirovali-rossii-kakovy-harakteristiki_n3229680",
-      "domain": "24tv.ua",
-      "seendate": "20261220T121500Z"
+      "title": "Football match in Benin halted after swarm of bees invades pitch",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Mon, 21 Dec 2026 14:01:14 +0000"
     },
     {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
-      "domain": "dailyadvance.com",
-      "seendate": "20261220T174500Z"
+      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Mon, 21 Dec 2026 13:40:58 +0000"
     },
     {
-      "title": "Zelenskiy , Rusyanın son haftada 25 füze ve 2 bin 200  e yakın İHA kullandığını bildirdi",
-      "url": "https://www.haberler.com/guncel/zelenskiy-rusya-nin-son-haftada-25-fuze-ve-2-bin-20544115-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261220T121500Z"
+      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Mon, 21 Dec 2026 13:24:24 +0000"
     },
     {
-      "title": "IISS raporunda dikkat çeken Türkiye vurgusu ! Etkin bir bölgesel g",
-      "url": "https://www.turkiyegazetesi.com.tr/dunya/iiss-raporunda-dikkat-ceken-turkiye-vurgusu-etkin-bir-bolgesel-guc-1837175",
-      "domain": "turkiyegazetesi.com.tr",
-      "seendate": "20261220T174500Z"
-    },
-    {
-      "title": "Daily Express : Британцы вызвали полицию из - за мнимого вторжения войск РФ",
-      "url": "https://life.ru/p/nachalos-britantsy-nalozhili-v-shtany-uvidev-russkuyu-armiyu-u-sebya-pod-bokom",
-      "domain": "life.ru",
-      "seendate": "20261220T174500Z"
-    },
-    {
-      "title": "Understanding India through battlefields - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/books/understanding-india-through-battlefields/article71644541.ece",
-      "domain": "thehindubusinessline.com",
-      "seendate": "20261220T174500Z"
+      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Mon, 21 Dec 2026 13:13:56 +0000"
     }
   ]
 }
