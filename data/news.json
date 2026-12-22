@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:26:29Z",
+  "generatedAt": "2026-12-22T10:37:54Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -10,10 +10,22 @@
       "seendate": "20261221T231500Z"
     },
     {
+      "title": "Lý do Tổng thống Zelensky sẵn sàng từ chức để đổi lấy hòa bình cho Ukraine",
+      "url": "https://dantri.com.vn/the-gioi/ly-do-tong-thong-zelensky-san-sang-tu-chuc-de-doi-lay-hoa-binh-cho-ukraine-20261222102705025.htm",
+      "domain": "dantri.com.vn",
+      "seendate": "20261222T040000Z"
+    },
+    {
       "title": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
       "url": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
       "domain": "military.com",
       "seendate": "20261222T011500Z"
+    },
+    {
+      "title": "Το Ιράν έπληξε βάση patriot των ΗΠΑ στο Κουβέιτ – Αναφορές για ισχυρές εκρήξεις",
+      "url": "https://www.kathimerini.gr/world/564669637/to-iran-eplixe-vasi-patriot-ton-ipa-sto-koyveit-anafores-gia-ischyres-ekrixeis/",
+      "domain": "kathimerini.gr",
+      "seendate": "20261222T063000Z"
     },
     {
       "title": "Iran cảnh báo đáp trả nếu bị tấn công từ căn cứ trong khu vực",
@@ -26,6 +38,24 @@
       "url": "https://www.aljazeera.net/news/2026/12/22/%D8%B9%D8%A7%D8%AC%D9%84-%D9%85%D8%B1%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%B5%D9%81%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%86%D8%B0%D8%A7%D8%B1-6",
       "domain": "aljazeera.net",
       "seendate": "20261221T231500Z"
+    },
+    {
+      "title": "ΗΠΑ : Εγκρίθηκε πώληση στρατιωτικού δορυφορικού εξοπλισμού στη Σαουδική Αραβία , έναντι 12 δισ . δολαρίων",
+      "url": "https://www.naftemporiki.gr/kosmos/2206555/ipa-egkrithike-polisi-stratiotikoy-doryforikoy-exoplismoy-sti-saoydiki-aravia-enanti-12-dis-dolarion/",
+      "domain": "naftemporiki.gr",
+      "seendate": "20261222T063000Z"
+    },
+    {
+      "title": "Το Ιράν ανακοινώνει ότι στοχοποίησε σύστημα Patriot σε βάση των ΗΠΑ στο Κουβέιτ",
+      "url": "https://www.in.gr/2026/12/22/world/to-iran-anakoinonei-oti-stoxopoiise-patriot-se-vasi-ton-ipa-sto-kouveit/",
+      "domain": "in.gr",
+      "seendate": "20261222T040000Z"
+    },
+    {
+      "title": "Iran claims strike on US air defence system at Kuwait Ali Al Salem air base",
+      "url": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-air-defence-system-at-kuwait-s-ali-al-salem-air-base-watch-article-14108815.html",
+      "domain": "moneycontrol.com",
+      "seendate": "20261222T040000Z"
     },
     {
       "title": "Iran Merudal Pangkalan Kuwait , Klaim Gempur Sistem Pertahanan Patriot AS",
@@ -44,36 +74,6 @@
       "url": "https://www.yeniakit.com.tr/haber/suudi-arabistanin-dogusunda-saldiri-alarmi-verildi-ardindan-kaldirildi-2040241.html",
       "domain": "yeniakit.com.tr",
       "seendate": "20261221T233000Z"
-    },
-    {
-      "title": "Kuwait responds to hostile drone , missile threats as sirens sound nationwide",
-      "url": "http://www.jpost.com/middle-east/iran-news/article-918937",
-      "domain": "jpost.com",
-      "seendate": "20261221T233000Z"
-    },
-    {
-      "title": "Загроза балістики для Прикарпаття : Марцінків сказав , коли можливі удари РФ Укрaїнa",
-      "url": "https://tsn.ua/ukrayina/rosiyska-balistyka-moze-dolitaty-do-ivano-frankivska-mer-martsinkiv-nazvav-koly-tse-stanetsia-3249367.html",
-      "domain": "tsn.ua",
-      "seendate": "20261221T131500Z"
-    },
-    {
-      "title": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
-      "url": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
-      "domain": "aa.com.tr",
-      "seendate": "20261221T131500Z"
-    },
-    {
-      "title": "Chiến sự Ukraine 21 / 12 : Hành động bất ngờ của Nga ở Zaporizhia",
-      "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-2112-hanh-dong-bat-ngo-cua-nga-o-zaporizhia-20261221113040730.htm",
-      "domain": "dantri.com.vn",
-      "seendate": "20261221T061500Z"
-    },
-    {
-      "title": "Μακρόν από τον Λίβανο : Η σύγκρουση στη Μέση Ανατολή οδηγεί σε αδιέξοδο",
-      "url": "https://www.newsbomb.gr/kosmos/story/1784837/makron-apo-ton-livano-i-sygkrousi-sti-mesi-anatoli-odigei-se-adieksodo",
-      "domain": "newsbomb.gr",
-      "seendate": "20261222T011500Z"
     }
   ]
 }
