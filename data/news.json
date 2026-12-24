@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-23T21:38:14.944650+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-24T01:53:04Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 23 Dec 2026 18:43:15 GMT"
+      "title": "ABŞ - nin raket anbarları boşalır - İran Vaşinqtonu strateji dalana saldı",
+      "url": "https://musavat.com/news/abs-nin-raket-anbarlari-bosalir-iran-vasinqtonu-strateji-dalana-saldi_1314992.html",
+      "domain": "musavat.com",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 23 Dec 2026 16:02:19 GMT"
+      "title": "Ukraine - Russia war latest : Moscow launches massive ballistic barrage hours before Christmas ceasefire",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+      "domain": "independent.co.uk",
+      "seendate": "20261223T143000Z"
     },
     {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 23 Dec 2026 16:56:28 GMT"
+      "title": "Cessar - fogo Ucrânia e Rússia : Trump celebra início da trégua",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml",
+      "domain": "g1.globo.com",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 23 Dec 2026 12:36:17 GMT"
+      "title": "Президент США Дональд Трамп назвал рождественское перемирие на Украине « важным шагом на пути к миру » РБК",
+      "url": "https://www.rbc.ru/politics/24/12/2026/6b2c5c3e5a70d0b33201e765",
+      "domain": "rbc.ru",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 23 Dec 2026 08:03:46 GMT"
+      "title": "Ζελένσκι : Απάντηση στη Ρωσία αν παραβιάσει την εκεχειρία – Πρόταση για παράταση μετά τις 8 Ιανουαρίου",
+      "url": "https://www.skai.gr/news/world/zelenski-apantisi-sti-rosia-an-paraviasei-tin-ekexeiria-protasi-gia-paratasi-meta-tis-8-ia",
+      "domain": "skai.gr",
+      "seendate": "20261223T211500Z"
     },
     {
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 23 Dec 2026 20:45:07 +0000"
+      "title": "Afghanistan strikes North Waziristan site in retaliation for Pakistan airstrikes",
+      "url": "https://www.jpost.com/middle-east/article-919192",
+      "domain": "jpost.com",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 23 Dec 2026 20:42:49 +0000"
+      "title": "  Persistent series of heinous acts of aggression : India slams Pakistan over airstrikes in Afghanistan",
+      "url": "http://www.iraqsun.com/news/279521191/persistent-series-of-heinous-acts-of-aggression-india-slams-pakistan-over-airstrikes-in-afghanistan",
+      "domain": "iraqsun.com",
+      "seendate": "20261223T211500Z"
     },
     {
-      "title": "Is Iran’s influence in the Middle East waning?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 23 Dec 2026 20:29:35 +0000"
+      "title": "Повітряні сили ЗСУ повідомили про атаку РФ понад 40 ракетами та 243 БпЛА , основний напрямок – Київщина",
+      "url": "https://www.radiosvoboda.org/a/news-ataka-rf-povitryani-syly-zsu/33926531.html",
+      "domain": "radiosvoboda.org",
+      "seendate": "20261223T143000Z"
     },
     {
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 23 Dec 2026 20:01:07 +0000"
+      "title": "러시아ㆍ우크라  48시간 성탄 휴전  돌입 [ 종합 ] ",
+      "url": "https://www.etoday.co.kr/news/view/2664911",
+      "domain": "etoday.co.kr",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 23 Dec 2026 19:50:40 +0000"
+      "title": "Täm tiedetn Suomeen lentäneestä droonista tai ohjuksesta",
+      "url": "https://www.iltalehti.fi/kotimaa/a/086de615-9cf2-4fe1-9fb7-e0afa5678542",
+      "domain": "iltalehti.fi",
+      "seendate": "20261223T211500Z"
+    },
+    {
+      "title": "Трамп назвал перемирие между РФ и Украиной важным шагом к урегулированию конфликта",
+      "url": "https://www.interfax.ru/world/1138602",
+      "domain": "interfax.ru",
+      "seendate": "20261224T011500Z"
+    },
+    {
+      "title": "Semoga Perdamaian segera Terwujud , Sekjen PBB Desak Pemimpin Dunia Hentikan Perang dan Buka Akses Bantuan",
+      "url": "https://koran-jakarta.com/2026-12-24/semoga-perdamaian-segera-terwujud-sekjen-pbb-desak-pemimpin-dunia-hentikan-perang-dan-buka-akses-bantuan",
+      "domain": "koran-jakarta.com",
+      "seendate": "20261224T011500Z"
     }
   ]
 }
