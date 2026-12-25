@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-24T20:54:12.294156+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-25T01:02:14Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 17:14:35 GMT"
+      "title": "ABŞ - nin raket anbarları boşalır - İran Vaşinqtonu strateji dalana saldı",
+      "url": "https://musavat.com/news/abs-nin-raket-anbarlari-bosalir-iran-vasinqtonu-strateji-dalana-saldi_1314992.html",
+      "domain": "musavat.com",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 12:52:12 GMT"
+      "title": "日擬擴大與那國島軍事部署 因應中國潛在威脅 ｜ 公視新聞 PNN",
+      "url": "https://news.pts.org.tw/article/841540",
+      "domain": "news.pts.org.tw",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 15:31:12 GMT"
+      "title": "Cessar - fogo Ucrânia e Rússia : Trump celebra início da trégua",
+      "url": "https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml",
+      "domain": "g1.globo.com",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 16:58:08 GMT"
+      "title": "Κύπρος : Συναγερμός στις βρετανικές βάσεις στο Ακρωτήρι για αεροπορική επιδρομή",
+      "url": "https://www.inewsgr.com/362/kypros-synagermos-stis-vretanikes-vaseis-sto-akrotiri-gia-aeroporiki-epidromi.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 16:40:54 GMT"
+      "title": "Ağroturda hava saldırısı alarmı verilmişti : Tanımlanamayan cisim üs bölgesinden uzaklaştı - Gündem Kıbrıs Gazetesi",
+      "url": "https://www.gundemkibris.com/agroturda-hava-saldirisi-alarmi-verilmisti-tanimlanamayan-cisim-us-bolgesinden-uzaklasti",
+      "domain": "gundemkibris.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 24 Dec 2026 20:30:39 +0000"
+      "title": "Президент США Дональд Трамп назвал рождественское перемирие на Украине « важным шагом на пути к миру » РБК",
+      "url": "https://www.rbc.ru/politics/24/12/2026/6b2c5c3e5a70d0b33201e765",
+      "domain": "rbc.ru",
+      "seendate": "20261224T011500Z"
     },
     {
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 24 Dec 2026 20:24:59 +0000"
+      "title": "北韓今年射彈量暴增 英國智庫 ： 著重協同攻擊能力 - 國際",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5683239",
+      "domain": "news.ltn.com.tw",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 24 Dec 2026 20:19:29 +0000"
+      "title": "Ağrotur Üssü  nde hava saldırısı alarmı ! Sirenler çaldı - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
+      "url": "https://kibrisgazetesi.com/agrotur-ussu-cevresinde-hava-saldirisi-uyarisi/",
+      "domain": "kibrisgazetesi.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 24 Dec 2026 19:52:23 +0000"
+      "title": "Houthi - Saudi confrontation drags on as 2026 ends , retaliatory attacks dampen peace prospects",
+      "url": "https://www.prokerala.com/news/articles/a1853259.html",
+      "domain": "prokerala.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Thu, 24 Dec 2026 19:36:19 +0000"
+      "title": "Kıbrısta İngiliz askeri üssünde hava saldırısı alarmı",
+      "url": "https://www.haberler.com/haberler/kibrista-ingiliz-askeri-ussunde-hava-saldirisi-20559065-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
+      "url": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
+      "domain": "wsvn.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Κύπρος : Αναστάτωση στο Ακρωτήρι μετά από συναγερμό για αεροπορική επιδρομή",
+      "url": "https://www.tanea.gr/2026/12/24/world/kypros-anastatosi-sto-akrotiri-meta-apo-synagermo-gia-aeroporiki-epidromi/",
+      "domain": "tanea.gr",
+      "seendate": "20261224T160000Z"
     }
   ]
 }
