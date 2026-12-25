@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-25T07:37:34.076909+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-25T15:10:35Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 05:56:40 GMT"
+      "title": "日擬擴大與那國島軍事部署 因應中國潛在威脅 ｜ 公視新聞 PNN",
+      "url": "https://news.pts.org.tw/article/841540",
+      "domain": "news.pts.org.tw",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 20:56:02 GMT"
+      "title": "Κύπρος : Συναγερμός στις βρετανικές βάσεις στο Ακρωτήρι για αεροπορική επιδρομή",
+      "url": "https://www.inewsgr.com/362/kypros-synagermos-stis-vretanikes-vaseis-sto-akrotiri-gia-aeroporiki-epidromi.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 01:21:15 GMT"
+      "title": "北韓今年射彈量暴增 英國智庫 ： 著重協同攻擊能力 - 國際",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5683239",
+      "domain": "news.ltn.com.tw",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 15:31:12 GMT"
+      "title": "Ağroturda hava saldırısı alarmı verilmişti : Tanımlanamayan cisim üs bölgesinden uzaklaştı - Gündem Kıbrıs Gazetesi",
+      "url": "https://www.gundemkibris.com/agroturda-hava-saldirisi-alarmi-verilmisti-tanimlanamayan-cisim-us-bolgesinden-uzaklasti",
+      "domain": "gundemkibris.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 24 Dec 2026 19:16:27 GMT"
+      "title": "Ukraine FP - 7 : The homegrown ballistic missile that gives Kyiv much - needed boost",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-ballistic-missile-fp-7-russia-strike-b3108330.html",
+      "domain": "independent.co.uk",
+      "seendate": "20261225T120000Z"
     },
     {
-      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-      "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 07:11:28 +0000"
+      "title": "Ağrotur Üssü  nde hava saldırısı alarmı ! Sirenler çaldı - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
+      "url": "https://kibrisgazetesi.com/agrotur-ussu-cevresinde-hava-saldirisi-uyarisi/",
+      "domain": "kibrisgazetesi.com",
+      "seendate": "20261224T160000Z"
     },
     {
-      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 06:55:02 +0000"
+      "title": "Houthi - Saudi confrontation drags on as 2026 ends , retaliatory attacks dampen peace prospects",
+      "url": "https://www.prokerala.com/news/articles/a1853259.html",
+      "domain": "prokerala.com",
+      "seendate": "20261224T164500Z"
     },
     {
-      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 06:47:54 +0000"
+      "title": "Arab News | Russia accuses Ukraine of violating Christmas truce over 3 , 000 times",
+      "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725",
+      "domain": "arabnews.com",
+      "seendate": "20261225T101500Z"
     },
     {
-      "title": "Iraq’s prime minister says army to be deployed across country",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 06:40:04 +0000"
+      "title": "科威特防空系統聖誕夜攔截無人機 美軍駐地成潛在目標",
+      "url": "https://n.yam.com/Article/20261225576798",
+      "domain": "n.yam.com",
+      "seendate": "20261225T101500Z"
     },
     {
-      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-      "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 06:37:03 +0000"
+      "title": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
+      "url": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
+      "domain": "wsvn.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "Kıbrısta İngiliz askeri üssünde hava saldırısı alarmı",
+      "url": "https://www.haberler.com/haberler/kibrista-ingiliz-askeri-ussunde-hava-saldirisi-20559065-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261224T164500Z"
+    },
+    {
+      "title": "IDF Probe Finds Hostage Tamir Nimrodi Was Likely Killed in Gaza Airstrike Two Days After Oct . 7 Abduction",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
+      "domain": "haaretz.com",
+      "seendate": "20261225T101500Z"
     }
   ]
 }
