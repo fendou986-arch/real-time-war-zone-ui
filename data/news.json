@@ -1,49 +1,13 @@
 {
-  "generatedAt": "2026-12-25T15:10:35Z",
+  "generatedAt": "2026-12-25T20:32:02Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
-    {
-      "title": "日擬擴大與那國島軍事部署 因應中國潛在威脅 ｜ 公視新聞 PNN",
-      "url": "https://news.pts.org.tw/article/841540",
-      "domain": "news.pts.org.tw",
-      "seendate": "20261224T164500Z"
-    },
-    {
-      "title": "Κύπρος : Συναγερμός στις βρετανικές βάσεις στο Ακρωτήρι για αεροπορική επιδρομή",
-      "url": "https://www.inewsgr.com/362/kypros-synagermos-stis-vretanikes-vaseis-sto-akrotiri-gia-aeroporiki-epidromi.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261224T160000Z"
-    },
-    {
-      "title": "北韓今年射彈量暴增 英國智庫 ： 著重協同攻擊能力 - 國際",
-      "url": "https://news.ltn.com.tw/news/world/breakingnews/5683239",
-      "domain": "news.ltn.com.tw",
-      "seendate": "20261224T160000Z"
-    },
-    {
-      "title": "Ağroturda hava saldırısı alarmı verilmişti : Tanımlanamayan cisim üs bölgesinden uzaklaştı - Gündem Kıbrıs Gazetesi",
-      "url": "https://www.gundemkibris.com/agroturda-hava-saldirisi-alarmi-verilmisti-tanimlanamayan-cisim-us-bolgesinden-uzaklasti",
-      "domain": "gundemkibris.com",
-      "seendate": "20261224T164500Z"
-    },
     {
       "title": "Ukraine FP - 7 : The homegrown ballistic missile that gives Kyiv much - needed boost",
       "url": "https://www.independent.co.uk/news/world/europe/ukraine-ballistic-missile-fp-7-russia-strike-b3108330.html",
       "domain": "independent.co.uk",
       "seendate": "20261225T120000Z"
-    },
-    {
-      "title": "Ağrotur Üssü  nde hava saldırısı alarmı ! Sirenler çaldı - Kıbrıs Gazetesi - Kıbrıs Haber , KKTC Son Dakika ve Gündem Haberleri",
-      "url": "https://kibrisgazetesi.com/agrotur-ussu-cevresinde-hava-saldirisi-uyarisi/",
-      "domain": "kibrisgazetesi.com",
-      "seendate": "20261224T160000Z"
-    },
-    {
-      "title": "Houthi - Saudi confrontation drags on as 2026 ends , retaliatory attacks dampen peace prospects",
-      "url": "https://www.prokerala.com/news/articles/a1853259.html",
-      "domain": "prokerala.com",
-      "seendate": "20261224T164500Z"
     },
     {
       "title": "Arab News | Russia accuses Ukraine of violating Christmas truce over 3 , 000 times",
@@ -58,22 +22,58 @@
       "seendate": "20261225T101500Z"
     },
     {
-      "title": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
-      "url": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
-      "domain": "wsvn.com",
-      "seendate": "20261224T164500Z"
-    },
-    {
-      "title": "Kıbrısta İngiliz askeri üssünde hava saldırısı alarmı",
-      "url": "https://www.haberler.com/haberler/kibrista-ingiliz-askeri-ussunde-hava-saldirisi-20559065-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261224T164500Z"
-    },
-    {
       "title": "IDF Probe Finds Hostage Tamir Nimrodi Was Likely Killed in Gaza Airstrike Two Days After Oct . 7 Abduction",
       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
       "domain": "haaretz.com",
       "seendate": "20261225T101500Z"
+    },
+    {
+      "title": "Finlandia dice que el objeto derribado el miércoles era  muy probablemente  un misil de crucero ruso Kh - 101",
+      "url": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html",
+      "domain": "larazon.es",
+      "seendate": "20261225T120000Z"
+    },
+    {
+      "title": "Объектом , сбитым над Финляндией 23 декабря , была российская крылатая ракета",
+      "url": "https://www.svoboda.org/a/obektom-sbitym-nad-finlyandiey-23-dekabrya-byla-rossiyskaya-krylataya-raketa/33927774.html",
+      "domain": "svoboda.org",
+      "seendate": "20261225T120000Z"
+    },
+    {
+      "title": "F - 35 krizi : Türkiye S - 400  leri Endonezyaya gönderiyor",
+      "url": "https://www.dw.com/tr/reuters-t%C3%BCrkiye-s-400leri-endonezyaya-g%C3%B6nderiyor/a-80294464",
+      "domain": "dw.com",
+      "seendate": "20261225T101500Z"
+    },
+    {
+      "title": "Presidentti Stubb ja pministeri Petteri Orpo pitävt tiedotustilaisuuden puoli yhdelt",
+      "url": "https://www.ts.fi/a/7174262",
+      "domain": "ts.fi",
+      "seendate": "20261225T101500Z"
+    },
+    {
+      "title": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas , and other Mideast news",
+      "url": "https://www.clickorlando.com/news/world/2026/12/25/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news/",
+      "domain": "clickorlando.com",
+      "seendate": "20261225T120000Z"
+    },
+    {
+      "title": "Finnish president says downed object was likely a Russian cruise missile",
+      "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+      "domain": "clickorlando.com",
+      "seendate": "20261225T120000Z"
+    },
+    {
+      "title": "Arakči : Otvaranje Ormuskog moreuza zavisi od obustavljanja američke agresije",
+      "url": "https://naslovi.net/2026-12-25/nin/arakci-otvaranje-ormuskog-moreuza-zavisi-od-obustavljanja-americke-agresije/42788747",
+      "domain": "naslovi.net",
+      "seendate": "20261225T120000Z"
+    },
+    {
+      "title": "Russian missile is caught on camera just before killing civilians as Xmas ceasefire is called",
+      "url": "https://www.dailymail.com/snapchat/article-16393951/Russian-missile-caught-camera-just-killing-civilians-Xmas-ceasefire-called.html",
+      "domain": "dailymail.com",
+      "seendate": "20261225T120000Z"
     }
   ]
 }
