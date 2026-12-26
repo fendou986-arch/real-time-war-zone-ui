@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-26T13:41:11Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-26T18:27:46.974933+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Guerre en Ukraine : la Russie frappe Kiev dès la fin de la trêve de Noël",
-      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html",
-      "domain": "bfmtv.com",
-      "seendate": "20261226T063000Z"
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
-      "title": "Εκρήξεις στο Κίεβο λίγο μετά τη λήξη της εκεχειρίας",
-      "url": "https://www.naftemporiki.gr/kosmos/2208335/ekrixeis-sto-kievo-ligo-meta-ti-lixi-tis-ekecheirias/",
-      "domain": "naftemporiki.gr",
-      "seendate": "20261226T063000Z"
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "title": "Αυτός είναι ο ρωσικός πύραυλος που σήμανε συναγερμό στην Ευρώπη",
-      "url": "https://www.inewsgr.com/255/aftos-einai-o-rosikos-pyravlos-pou-simane-synagermo-stin-evropi.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261226T063000Z"
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 18:18:43 GMT"
     },
     {
-      "title": "Dramaattiset 45 minuuttia järisyttivät Suomen joulua – Eilen kello 22 . 21 tapahtumiin tuli uusi knne",
-      "url": "https://www.iltalehti.fi/kotimaa/a/e02e559f-91b8-4960-a032-4d70861547d3",
-      "domain": "iltalehti.fi",
-      "seendate": "20261226T063000Z"
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 16:14:23 GMT"
     },
     {
-      "title": "러 , 성탄절 휴전 종료 1시간 만에 키이우 공습 … 11명 부상",
-      "url": "https://www.hani.co.kr/arti/international/international_general/1293756.html",
-      "domain": "hani.co.kr",
-      "seendate": "20261226T063000Z"
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
-      "title": "一周新闻小测 ： 2026年12月26日",
-      "url": "http://www.ftchinese.com/interactive/ee654a42-b77b-4bb2-9a4c-d76d0c6c1bb0",
-      "domain": "ftchinese.com",
-      "seendate": "20261226T063000Z"
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sat, 26 Dec 2026 17:54:47 +0000"
     },
     {
-      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
-      "domain": "kcci.com",
-      "seendate": "20261226T063000Z"
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sat, 26 Dec 2026 17:24:30 +0000"
     },
     {
-      "title": "Взвыли сирены : в Свердловской и Челябинской областях объявили ракетную опасность | Свердловская область",
-      "url": "https://fedpress.ru/news/66/incidents/3465349",
-      "domain": "fedpress.ru",
-      "seendate": "20261226T063000Z"
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sat, 26 Dec 2026 17:05:04 +0000"
     },
     {
-      "title": "Nga lên tiếng về năng lực răn đe của tên lửa xuyên lục địa Sarmat",
-      "url": "https://baotintuc.vn/nga-len-tieng-ve-nang-luc-ran-de-cua-ten-lua-xuyen-luc-dia-sarmat-post1414157.html",
-      "domain": "baotintuc.vn",
-      "seendate": "20261226T063000Z"
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sat, 26 Dec 2026 16:55:29 +0000"
     },
     {
-      "title": "Ракетную опасность объявили в Оренбургской и Кировской областях | Оренбургская область",
-      "url": "https://fedpress.ru/news/56/incidents/3465351",
-      "domain": "fedpress.ru",
-      "seendate": "20261226T063000Z"
-    },
-    {
-      "title": "Александр Кирш : Почти вся Европа , включая Лондон и Париж , – под угрозой атаки из Калининграда Блоги",
-      "url": "https://www.obozrevatel.com/section-politics-news/news-mayzhe-vsya-yevropa-vklyuchayuchy-london-i-paryzh-pid-zahrozoyu-ataky-z-kalininhrada-26-12-2026.html",
-      "domain": "obozrevatel.com",
-      "seendate": "20261226T063000Z"
-    },
-    {
-      "title": "基輔遭俄飛彈攻擊 雙方互控違耶誕停火規定 ｜ 公視新聞 PNN",
-      "url": "https://news.pts.org.tw/article/841758",
-      "domain": "news.pts.org.tw",
-      "seendate": "20261226T063000Z"
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sat, 26 Dec 2026 16:39:26 +0000"
     }
   ]
 }
