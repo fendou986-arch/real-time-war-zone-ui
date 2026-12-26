@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-26T00:32:07.501276+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-26T06:36:05Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 23:21:36 GMT"
+      "title": "Guerre en Ukraine : la Russie frappe Kiev dès la fin de la trêve de Noël",
+      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html",
+      "domain": "bfmtv.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 14:01:20 GMT"
+      "title": "Εκρήξεις στο Κίεβο λίγο μετά τη λήξη της εκεχειρίας",
+      "url": "https://www.naftemporiki.gr/kosmos/2208335/ekrixeis-sto-kievo-ligo-meta-ti-lixi-tis-ekecheirias/",
+      "domain": "naftemporiki.gr",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 21:15:05 GMT"
+      "title": "Ukraine FP - 7 : The homegrown ballistic missile that gives Kyiv much - needed boost",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-ballistic-missile-fp-7-russia-strike-b3108330.html",
+      "domain": "independent.co.uk",
+      "seendate": "20261225T120000Z"
     },
     {
-      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 16:09:00 GMT"
+      "title": "Arab News | Russia accuses Ukraine of violating Christmas truce over 3 , 000 times",
+      "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725",
+      "domain": "arabnews.com",
+      "seendate": "20261225T101500Z"
     },
     {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 25 Dec 2026 19:26:38 GMT"
+      "title": "科威特防空系統聖誕夜攔截無人機 美軍駐地成潛在目標",
+      "url": "https://n.yam.com/Article/20261225576798",
+      "domain": "n.yam.com",
+      "seendate": "20261225T101500Z"
     },
     {
-      "title": "King Charles warns of technology’s potential for harm in Christmas message",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sat, 26 Dec 2026 00:19:26 +0000"
+      "title": "IDF Probe Finds Hostage Tamir Nimrodi Was Likely Killed in Gaza Airstrike Two Days After Oct . 7 Abduction",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
+      "domain": "haaretz.com",
+      "seendate": "20261225T101500Z"
     },
     {
-      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sat, 26 Dec 2026 00:00:00 +0000"
+      "title": "Αυτός είναι ο ρωσικός πύραυλος που σήμανε συναγερμό στην Ευρώπη",
+      "url": "https://www.inewsgr.com/255/aftos-einai-o-rosikos-pyravlos-pou-simane-synagermo-stin-evropi.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Pro-unification parties agree to form Northern Cyprus government",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 23:50:58 +0000"
+      "title": "Finlandia dice que el objeto derribado el miércoles era  muy probablemente  un misil de crucero ruso Kh - 101",
+      "url": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html",
+      "domain": "larazon.es",
+      "seendate": "20261225T120000Z"
     },
     {
-      "title": "AI Disaster Deadlines",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 23:31:32 +0000"
+      "title": "Объектом , сбитым над Финляндией 23 декабря , была российская крылатая ракета",
+      "url": "https://www.svoboda.org/a/obektom-sbitym-nad-finlyandiey-23-dekabrya-byla-rossiyskaya-krylataya-raketa/33927774.html",
+      "domain": "svoboda.org",
+      "seendate": "20261225T120000Z"
     },
     {
-      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 25 Dec 2026 23:08:46 +0000"
+      "title": "Dramaattiset 45 minuuttia järisyttivät Suomen joulua – Eilen kello 22 . 21 tapahtumiin tuli uusi knne",
+      "url": "https://www.iltalehti.fi/kotimaa/a/e02e559f-91b8-4960-a032-4d70861547d3",
+      "domain": "iltalehti.fi",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "F - 35 krizi : Türkiye S - 400  leri Endonezyaya gönderiyor",
+      "url": "https://www.dw.com/tr/reuters-t%C3%BCrkiye-s-400leri-endonezyaya-g%C3%B6nderiyor/a-80294464",
+      "domain": "dw.com",
+      "seendate": "20261225T101500Z"
+    },
+    {
+      "title": "Presidentti Stubb ja pministeri Petteri Orpo pitävt tiedotustilaisuuden puoli yhdelt",
+      "url": "https://www.ts.fi/a/7174262",
+      "domain": "ts.fi",
+      "seendate": "20261225T101500Z"
     }
   ]
 }
