@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:36:05Z",
+  "generatedAt": "2026-12-26T13:41:11Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -16,46 +16,10 @@
       "seendate": "20261226T063000Z"
     },
     {
-      "title": "Ukraine FP - 7 : The homegrown ballistic missile that gives Kyiv much - needed boost",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-ballistic-missile-fp-7-russia-strike-b3108330.html",
-      "domain": "independent.co.uk",
-      "seendate": "20261225T120000Z"
-    },
-    {
-      "title": "Arab News | Russia accuses Ukraine of violating Christmas truce over 3 , 000 times",
-      "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725",
-      "domain": "arabnews.com",
-      "seendate": "20261225T101500Z"
-    },
-    {
-      "title": "科威特防空系統聖誕夜攔截無人機 美軍駐地成潛在目標",
-      "url": "https://n.yam.com/Article/20261225576798",
-      "domain": "n.yam.com",
-      "seendate": "20261225T101500Z"
-    },
-    {
-      "title": "IDF Probe Finds Hostage Tamir Nimrodi Was Likely Killed in Gaza Airstrike Two Days After Oct . 7 Abduction",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
-      "domain": "haaretz.com",
-      "seendate": "20261225T101500Z"
-    },
-    {
       "title": "Αυτός είναι ο ρωσικός πύραυλος που σήμανε συναγερμό στην Ευρώπη",
       "url": "https://www.inewsgr.com/255/aftos-einai-o-rosikos-pyravlos-pou-simane-synagermo-stin-evropi.htm",
       "domain": "inewsgr.com",
       "seendate": "20261226T063000Z"
-    },
-    {
-      "title": "Finlandia dice que el objeto derribado el miércoles era  muy probablemente  un misil de crucero ruso Kh - 101",
-      "url": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html",
-      "domain": "larazon.es",
-      "seendate": "20261225T120000Z"
-    },
-    {
-      "title": "Объектом , сбитым над Финляндией 23 декабря , была российская крылатая ракета",
-      "url": "https://www.svoboda.org/a/obektom-sbitym-nad-finlyandiey-23-dekabrya-byla-rossiyskaya-krylataya-raketa/33927774.html",
-      "domain": "svoboda.org",
-      "seendate": "20261225T120000Z"
     },
     {
       "title": "Dramaattiset 45 minuuttia järisyttivät Suomen joulua – Eilen kello 22 . 21 tapahtumiin tuli uusi knne",
@@ -64,16 +28,52 @@
       "seendate": "20261226T063000Z"
     },
     {
-      "title": "F - 35 krizi : Türkiye S - 400  leri Endonezyaya gönderiyor",
-      "url": "https://www.dw.com/tr/reuters-t%C3%BCrkiye-s-400leri-endonezyaya-g%C3%B6nderiyor/a-80294464",
-      "domain": "dw.com",
-      "seendate": "20261225T101500Z"
+      "title": "러 , 성탄절 휴전 종료 1시간 만에 키이우 공습 … 11명 부상",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1293756.html",
+      "domain": "hani.co.kr",
+      "seendate": "20261226T063000Z"
     },
     {
-      "title": "Presidentti Stubb ja pministeri Petteri Orpo pitävt tiedotustilaisuuden puoli yhdelt",
-      "url": "https://www.ts.fi/a/7174262",
-      "domain": "ts.fi",
-      "seendate": "20261225T101500Z"
+      "title": "一周新闻小测 ： 2026年12月26日",
+      "url": "http://www.ftchinese.com/interactive/ee654a42-b77b-4bb2-9a4c-d76d0c6c1bb0",
+      "domain": "ftchinese.com",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
+      "domain": "kcci.com",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "Взвыли сирены : в Свердловской и Челябинской областях объявили ракетную опасность | Свердловская область",
+      "url": "https://fedpress.ru/news/66/incidents/3465349",
+      "domain": "fedpress.ru",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "Nga lên tiếng về năng lực răn đe của tên lửa xuyên lục địa Sarmat",
+      "url": "https://baotintuc.vn/nga-len-tieng-ve-nang-luc-ran-de-cua-ten-lua-xuyen-luc-dia-sarmat-post1414157.html",
+      "domain": "baotintuc.vn",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "Ракетную опасность объявили в Оренбургской и Кировской областях | Оренбургская область",
+      "url": "https://fedpress.ru/news/56/incidents/3465351",
+      "domain": "fedpress.ru",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "Александр Кирш : Почти вся Европа , включая Лондон и Париж , – под угрозой атаки из Калининграда Блоги",
+      "url": "https://www.obozrevatel.com/section-politics-news/news-mayzhe-vsya-yevropa-vklyuchayuchy-london-i-paryzh-pid-zahrozoyu-ataky-z-kalininhrada-26-12-2026.html",
+      "domain": "obozrevatel.com",
+      "seendate": "20261226T063000Z"
+    },
+    {
+      "title": "基輔遭俄飛彈攻擊 雙方互控違耶誕停火規定 ｜ 公視新聞 PNN",
+      "url": "https://news.pts.org.tw/article/841758",
+      "domain": "news.pts.org.tw",
+      "seendate": "20261226T063000Z"
     }
   ]
 }
