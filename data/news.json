@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-27T01:38:13Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-27T07:46:04.246253+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Professori : Tästä syystä Trump ei puolusta Suomea julkisuudessa –  Oheis­vahinkoja  ",
-      "url": "https://www.is.fi/ulkomaat/art-2000012503394.html",
-      "domain": "is.fi",
-      "seendate": "20261226T230000Z"
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 06:48:17 GMT"
     },
     {
-      "title": "İsrail ordusu , Hizbullah  ın askeri kanadının liderini hedef aldığını ileri sürdü",
-      "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072",
-      "domain": "aa.com.tr",
-      "seendate": "20261226T230000Z"
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 00:40:13 GMT"
     },
     {
-      "title": "Washington Post : Ο ρωσικός πύραυλος κατευθυνόταν σε βάση πυρομαχικών του ΝΑΤΟ πριν αναχαιτιστεί από τη φινλανδική Πολεμική Αεροπορία",
-      "url": "https://www.inewsgr.com/97/Washington-Post-o-rosikos-pyravlos-katefthynotan-se-vasi-pyromachikon-tou-nato-prin-anachaitistei-apo-ti-finlandiki-polemiki-aeroporia.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261226T233000Z"
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 02:07:06 GMT"
     },
     {
-      "title": "Guerre en Ukraine : la Russie frappe Kiev dès la fin de la trêve de Noël",
-      "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-russie-frappe-kiev-des-la-fin-de-la-treve-de-noel_AD-202612260022.html",
-      "domain": "bfmtv.com",
-      "seendate": "20261226T063000Z"
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
-      "title": "Umro pukovnik u penziji Boško Dotlić",
-      "url": "https://www.blic.rs/vesti/drustvo/umro-pukovnik-u-penziji-bosko-dotlic/974gdwv",
-      "domain": "blic.rs",
-      "seendate": "20261226T233000Z"
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "title": "Εκρήξεις στο Κίεβο λίγο μετά τη λήξη της εκεχειρίας",
-      "url": "https://www.naftemporiki.gr/kosmos/2208335/ekrixeis-sto-kievo-ligo-meta-ti-lixi-tis-ekecheirias/",
-      "domain": "naftemporiki.gr",
-      "seendate": "20261226T063000Z"
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 07:17:03 +0000"
     },
     {
-      "title": "Israel targets Hezbollah chief of staff Bilal Abu Issa in airstrike near Beirut",
-      "url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut/",
-      "domain": "nypost.com",
-      "seendate": "20261226T233000Z"
+      "title": "Trump has not lost his power to shape US politics",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 07:04:44 +0000"
     },
     {
-      "title": "Αυτός είναι ο ρωσικός πύραυλος που σήμανε συναγερμό στην Ευρώπη",
-      "url": "https://www.inewsgr.com/255/aftos-einai-o-rosikos-pyravlos-pou-simane-synagermo-stin-evropi.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261226T063000Z"
+      "title": "One killed as two trains collide in northern Egypt",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 06:59:13 +0000"
     },
     {
-      "title": "Israel says struck  senior  Hezbollah official in central Lebanon",
-      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/israel-says-struck-senior-hezbollah-official-in-central-lebanon",
-      "domain": "freemalaysiatoday.com",
-      "seendate": "20261226T223000Z"
+      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 06:58:06 +0000"
     },
     {
-      "title": "Ρωσικό drone μπήκε στον εναέριο χώρο της Πολωνίας και συνετρίβη",
-      "url": "https://www.efsyn.gr/kosmos/1538189/polonia-rosiko-drone-mpike-ston-enaerio-horo-tis-polonias-kai-synetrivi/",
-      "domain": "efsyn.gr",
-      "seendate": "20261226T230000Z"
-    },
-    {
-      "title": "Dramaattiset 45 minuuttia järisyttivät Suomen joulua – Eilen kello 22 . 21 tapahtumiin tuli uusi knne",
-      "url": "https://www.iltalehti.fi/kotimaa/a/e02e559f-91b8-4960-a032-4d70861547d3",
-      "domain": "iltalehti.fi",
-      "seendate": "20261226T063000Z"
-    },
-    {
-      "title": "핀란드 , 미사일 격추 이어 러 수송기 영공 침범 의심 … 나토 동부 긴장 고조",
-      "url": "https://www.hani.co.kr/arti/international/international_general/1293768.html",
-      "domain": "hani.co.kr",
-      "seendate": "20261226T230000Z"
+      "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 06:03:04 +0000"
     }
   ]
 }
