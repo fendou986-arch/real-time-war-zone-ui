@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-27T14:50:36Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-27T19:14:41.104643+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Professori : Tästä syystä Trump ei puolusta Suomea julkisuudessa –  Oheis­vahinkoja  ",
-      "url": "https://www.is.fi/ulkomaat/art-2000012503394.html",
-      "domain": "is.fi",
-      "seendate": "20261226T230000Z"
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "url": "https://www.asiaone.com/asia/debris-intercepted-missile-kills-2-women-saudi-capital-houthis-are-blamed",
-      "domain": "asiaone.com",
-      "seendate": "20261227T080000Z"
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 08:33:11 GMT"
     },
     {
-      "title": "中东微纪录丨伊朗米纳卜之殇 ： 回访沙贾雷 · 塔耶贝小学",
-      "url": "https://baijiahao.baidu.com/s?id=1885689334126897764",
-      "domain": "baijiahao.baidu.com",
-      "seendate": "20261227T014500Z"
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 13:34:38 GMT"
     },
     {
-      "title": "ملايين الدولارات لإسقاط مسيّرات إيرانية .. كلفة الحرب الأمريكية قد تبلغ تريليون دولار",
-      "url": "https://arabic.euronews.com/2026/12/27/us-war-bill-on-iran-nears-one-trillion-dollars",
-      "domain": "arabic.euronews.com",
-      "seendate": "20261227T131500Z"
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 18:18:37 GMT"
     },
     {
-      "title": "İsrail ordusu , Hizbullah  ın askeri kanadının liderini hedef aldığını ileri sürdü",
-      "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072",
-      "domain": "aa.com.tr",
-      "seendate": "20261226T230000Z"
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Sun, 27 Dec 2026 15:37:15 GMT"
     },
     {
-      "title": "以军打击黎真主党武装总参谋长 以色列升级军事行动 _ 军事频道 _ 中华网",
-      "url": "https://military.china.com/news/13004177/20261227/50090446.html",
-      "domain": "military.china.com",
-      "seendate": "20261227T053000Z"
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 19:04:23 +0000"
     },
     {
-      "title": "Perang AS melawan Iran paksa maskapai tambah perjalanan 74 juta km",
-      "url": "https://www.antaranews.com/berita/5938511/perang-as-melawan-iran-paksa-maskapai-tambah-perjalanan-74-juta-km",
-      "domain": "antaranews.com",
-      "seendate": "20261227T030000Z"
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 18:46:51 +0000"
     },
     {
-      "title": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
-      "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
-      "domain": "geo.tv",
-      "seendate": "20261227T033000Z"
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 18:04:36 +0000"
     },
     {
-      "title": "Washington Post : Ο ρωσικός πύραυλος κατευθυνόταν σε βάση πυρομαχικών του ΝΑΤΟ πριν αναχαιτιστεί από τη φινλανδική Πολεμική Αεροπορία",
-      "url": "https://www.inewsgr.com/97/Washington-Post-o-rosikos-pyravlos-katefthynotan-se-vasi-pyromachikon-tou-nato-prin-anachaitistei-apo-ti-finlandiki-polemiki-aeroporia.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261226T233000Z"
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 18:01:45 +0000"
     },
     {
-      "title": "缠斗近200年 美国为何死咬古巴不放 地缘政治博弈持续 _ 新闻频道 _ 中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261227/50090432.html",
-      "domain": "news.china.com",
-      "seendate": "20261227T053000Z"
-    },
-    {
-      "title": "Lãnh đạo Canada , Phần Lan nêu cách chấm dứt xung đột Nga - Ukraine",
-      "url": "https://baomoi.com/lanh-dao-canada-phan-lan-neu-cach-cham-dut-xung-dot-nga-ukraine-c56858647.epi",
-      "domain": "baomoi.com",
-      "seendate": "20261227T033000Z"
-    },
-    {
-      "title": "Iran tuyên bố buộc Mỹ phóng tên lửa phá hủy UAV của mình - Thế giới",
-      "url": "https://vietgiaitri.com/iran-tuyen-bo-buoc-my-phong-ten-lua-pha-huy-uav-cua-minh-20261227i7844029/",
-      "domain": "vietgiaitri.com",
-      "seendate": "20261227T061500Z"
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Sun, 27 Dec 2026 17:59:10 +0000"
     }
   ]
 }
