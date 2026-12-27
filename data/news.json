@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-27T07:46:04.246253+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-27T14:50:36Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 27 Dec 2026 06:48:17 GMT"
+      "title": "Professori : Tästä syystä Trump ei puolusta Suomea julkisuudessa –  Oheis­vahinkoja  ",
+      "url": "https://www.is.fi/ulkomaat/art-2000012503394.html",
+      "domain": "is.fi",
+      "seendate": "20261226T230000Z"
     },
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 27 Dec 2026 00:40:13 GMT"
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "url": "https://www.asiaone.com/asia/debris-intercepted-missile-kills-2-women-saudi-capital-houthis-are-blamed",
+      "domain": "asiaone.com",
+      "seendate": "20261227T080000Z"
     },
     {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sun, 27 Dec 2026 02:07:06 GMT"
+      "title": "中东微纪录丨伊朗米纳卜之殇 ： 回访沙贾雷 · 塔耶贝小学",
+      "url": "https://baijiahao.baidu.com/s?id=1885689334126897764",
+      "domain": "baijiahao.baidu.com",
+      "seendate": "20261227T014500Z"
     },
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sat, 26 Dec 2026 13:05:14 GMT"
+      "title": "ملايين الدولارات لإسقاط مسيّرات إيرانية .. كلفة الحرب الأمريكية قد تبلغ تريليون دولار",
+      "url": "https://arabic.euronews.com/2026/12/27/us-war-bill-on-iran-nears-one-trillion-dollars",
+      "domain": "arabic.euronews.com",
+      "seendate": "20261227T131500Z"
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Sat, 26 Dec 2026 16:48:08 GMT"
+      "title": "İsrail ordusu , Hizbullah  ın askeri kanadının liderini hedef aldığını ileri sürdü",
+      "url": "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072",
+      "domain": "aa.com.tr",
+      "seendate": "20261226T230000Z"
     },
     {
-      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 27 Dec 2026 07:17:03 +0000"
+      "title": "以军打击黎真主党武装总参谋长 以色列升级军事行动 _ 军事频道 _ 中华网",
+      "url": "https://military.china.com/news/13004177/20261227/50090446.html",
+      "domain": "military.china.com",
+      "seendate": "20261227T053000Z"
     },
     {
-      "title": "Trump has not lost his power to shape US politics",
-      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 27 Dec 2026 07:04:44 +0000"
+      "title": "Perang AS melawan Iran paksa maskapai tambah perjalanan 74 juta km",
+      "url": "https://www.antaranews.com/berita/5938511/perang-as-melawan-iran-paksa-maskapai-tambah-perjalanan-74-juta-km",
+      "domain": "antaranews.com",
+      "seendate": "20261227T030000Z"
     },
     {
-      "title": "One killed as two trains collide in northern Egypt",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 27 Dec 2026 06:59:13 +0000"
+      "title": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
+      "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+      "domain": "geo.tv",
+      "seendate": "20261227T033000Z"
     },
     {
-      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-      "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 27 Dec 2026 06:58:06 +0000"
+      "title": "Washington Post : Ο ρωσικός πύραυλος κατευθυνόταν σε βάση πυρομαχικών του ΝΑΤΟ πριν αναχαιτιστεί από τη φινλανδική Πολεμική Αεροπορία",
+      "url": "https://www.inewsgr.com/97/Washington-Post-o-rosikos-pyravlos-katefthynotan-se-vasi-pyromachikon-tou-nato-prin-anachaitistei-apo-ti-finlandiki-polemiki-aeroporia.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261226T233000Z"
     },
     {
-      "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Sun, 27 Dec 2026 06:03:04 +0000"
+      "title": "缠斗近200年 美国为何死咬古巴不放 地缘政治博弈持续 _ 新闻频道 _ 中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261227/50090432.html",
+      "domain": "news.china.com",
+      "seendate": "20261227T053000Z"
+    },
+    {
+      "title": "Lãnh đạo Canada , Phần Lan nêu cách chấm dứt xung đột Nga - Ukraine",
+      "url": "https://baomoi.com/lanh-dao-canada-phan-lan-neu-cach-cham-dut-xung-dot-nga-ukraine-c56858647.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261227T033000Z"
+    },
+    {
+      "title": "Iran tuyên bố buộc Mỹ phóng tên lửa phá hủy UAV của mình - Thế giới",
+      "url": "https://vietgiaitri.com/iran-tuyen-bo-buoc-my-phong-ten-lua-pha-huy-uav-cua-minh-20261227i7844029/",
+      "domain": "vietgiaitri.com",
+      "seendate": "20261227T061500Z"
     }
   ]
 }
