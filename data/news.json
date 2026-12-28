@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-28T02:37:31Z",
+  "generatedAt": "2026-12-28T10:21:34Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
+    {
+      "title": "ABD , Kübayı neden vurdu ? İşte gerilim perde arkası ! ",
+      "url": "https://www.haber7.com/dunya/haber/3688572-abd-kubayi-neden-vurdu-iste-gerilim-perde-arkasi",
+      "domain": "haber7.com",
+      "seendate": "20261228T080000Z"
+    },
+    {
+      "title": "ABD , Kübayı neden vurdu ? İşte gerilimin perde arkası ! ",
+      "url": "https://www.haber7.com/dunya/haber/3688572-abd-kubayi-neden-vurdu-iste-gerilimin-perde-arkasi",
+      "domain": "haber7.com",
+      "seendate": "20261228T090000Z"
+    },
     {
       "title": "Secret study finds major planning , communications failures left US unprepared for Iran war : Report",
       "url": "https://aa.com.tr/en/middle-east/secret-study-finds-major-planning-communications-failures-left-us-unprepared-for-iran-war-report/4172702",
@@ -10,16 +22,16 @@
       "seendate": "20261227T231500Z"
     },
     {
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "url": "https://www.asiaone.com/asia/debris-intercepted-missile-kills-2-women-saudi-capital-houthis-are-blamed",
-      "domain": "asiaone.com",
-      "seendate": "20261227T080000Z"
-    },
-    {
       "title": "Air Force Study Warns of Missile Shortages After Trump Iran Strikes",
       "url": "https://radaronline.com/p/donald-trumps-war-iran-america-china-pentagon-study-warns-rebuild-weapons-stockpiles/",
       "domain": "radaronline.com",
       "seendate": "20261228T000000Z"
+    },
+    {
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "url": "https://www.whec.com/ap-top-news/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
+      "domain": "whec.com",
+      "seendate": "20261228T033000Z"
     },
     {
       "title": "Israel Strikes Hezbollah Weapons Sites In Eastern Lebanon ; President Joseph Aoun Condemns Attacks As Sovereignty Violation",
@@ -34,22 +46,16 @@
       "seendate": "20261227T173000Z"
     },
     {
+      "title": "ABD Küba savaşı SON DAKİKA ! Amerika Küba arasında neler oluyor , savaş mı başladı ? ",
+      "url": "https://www.haberler.com/haber/abd-kuba-savasi-son-dakika-amerika-kuba-arasinda-20567919-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261228T081500Z"
+    },
+    {
       "title": "Husiler , Suudi saldırılarında 1 çocuğun öldüğünü , 4 kişinin yaralandığını iddia etti",
       "url": "https://www.haberler.com/guncel/husiler-suudi-saldirilarinda-1-cocugun-oldugunu-4-20567361-haberi/",
       "domain": "haberler.com",
       "seendate": "20261228T000000Z"
-    },
-    {
-      "title": "ملايين الدولارات لإسقاط مسيّرات إيرانية .. كلفة الحرب الأمريكية قد تبلغ تريليون دولار",
-      "url": "https://arabic.euronews.com/2026/12/27/us-war-bill-on-iran-nears-one-trillion-dollars",
-      "domain": "arabic.euronews.com",
-      "seendate": "20261227T131500Z"
-    },
-    {
-      "title": "Guerre en Ukraine : Kyiv frappe une usine en Russie avec son missile balistique FP - 7 , une première depuis le début du conflit",
-      "url": "https://www.lindependant.fr/2026/12/27/guerre-en-ukraine-kyiv-frappe-une-usine-en-russie-avec-son-missile-balistique-fp-7-une-premiere-depuis-le-debut-du-conflit-13721520.php",
-      "domain": "lindependant.fr",
-      "seendate": "20261227T144500Z"
     },
     {
       "title": "Israel strikes Hezbollah weapons sites in Eastern Lebanon , military says",
@@ -58,22 +64,16 @@
       "seendate": "20261227T160000Z"
     },
     {
-      "title": "2026年度图片｜我们度过了怎样的一年① ： 硝烟未歇",
-      "url": "https://www.163.com/dy/article/LF7G92300514R9P4.html",
-      "domain": "163.com",
-      "seendate": "20261228T000000Z"
+      "title": "ملايين الدولارات لإسقاط مسيّرات إيرانية .. كلفة الحرب الأمريكية قد تبلغ تريليون دولار",
+      "url": "https://arabic.euronews.com/2026/12/27/us-war-bill-on-iran-nears-one-trillion-dollars",
+      "domain": "arabic.euronews.com",
+      "seendate": "20261227T131500Z"
     },
     {
-      "title": "以军打击黎真主党武装总参谋长 以色列升级军事行动 _ 军事频道 _ 中华网",
-      "url": "https://military.china.com/news/13004177/20261227/50090446.html",
-      "domain": "military.china.com",
-      "seendate": "20261227T053000Z"
-    },
-    {
-      "title": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
-      "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
-      "domain": "geo.tv",
-      "seendate": "20261227T033000Z"
+      "title": "ABD ile Küba arasındaki gerilim neden tırmanıyor ? ",
+      "url": "https://www.milliyet.com.tr/dunya/abd-ile-kuba-arasindaki-gerilim-neden-tirmaniyor-7828332",
+      "domain": "milliyet.com.tr",
+      "seendate": "20261228T081500Z"
     }
   ]
 }
