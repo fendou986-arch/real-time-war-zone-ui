@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2026-12-30T14:58:43.935524+00:00",
-  "source": "rss",
+  "generatedAt": "2026-12-30T21:07:08Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 30 Dec 2026 07:34:28 GMT"
+      "title": "Υεμένη - 12 νεκροί από σαουδαραβική επιδρομή στην Αλ - Νταλέα",
+      "url": "https://www.alphatv.gr/kosmos/iemeni-12-nekroi-apo-saoudaraviki-epidromi-stin-al-ntalea/",
+      "domain": "alphatv.gr",
+      "seendate": "20261230T180000Z"
     },
     {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 29 Dec 2026 21:34:32 GMT"
+      "title": "Υεμένη : 12 νεκροί σε αεροπορική επιδρομή της Σαουδικής Αραβίας",
+      "url": "https://www.newsbomb.gr/kosmos/story/1786671/yemeni-12-nekroi-se-aeroporiki-epidromi-tis-saoudikis-aravias",
+      "domain": "newsbomb.gr",
+      "seendate": "20261230T153000Z"
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 30 Dec 2026 13:14:06 GMT"
+      "title": "Υεμένη : Δώδεκα νεκροί από σαουδαραβική αεροπορική επιδρομή",
+      "url": "https://www.sigmalive.com/news/international/1343848/yemeni-dwdeka-nekri-apo-saoydaraviki-aeroporiki-epidromi",
+      "domain": "sigmalive.com",
+      "seendate": "20261230T150000Z"
     },
     {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 30 Dec 2026 14:53:49 GMT"
+      "title": "Δώδεκα νεκροί από σαουδαραβική αεροπορική επιδρομή εναντίον οχήματος στην Υεμένη",
+      "url": "https://www.inewsgr.com/500/dodeka-nekroi-apo-saoudaraviki-aeroporiki-epidromi-enantion-ochimatos-stin-yemeni.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261230T190000Z"
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Wed, 30 Dec 2026 10:47:35 GMT"
+      "title": "Ουκρανία : Πυραυλική επίθεση της Ρωσίας στο Κίεβο , λίγες ώρες πριν την εκεχειρία της Πρωτοχρονιάς",
+      "url": "https://www.naftemporiki.gr/kosmos/2209801/oykrania-pyrayliki-epithesi-tis-rosias-sto-kievo-liges-ores-prin-tin-ekecheiria-tis-protochronias/",
+      "domain": "naftemporiki.gr",
+      "seendate": "20261230T083000Z"
     },
     {
-      "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 30 Dec 2026 14:26:40 +0000"
+      "title": "Δώδεκα νεκροί στην Υεμένη από σαουδαραβική αεροπορική επιδρομή",
+      "url": "https://www.voria.gr/article/dodeka-nekroi-stin-yemeni-apo-saoydarabiki-aeroporiki-epidromi",
+      "domain": "voria.gr",
+      "seendate": "20261230T190000Z"
     },
     {
-      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 30 Dec 2026 14:05:55 +0000"
+      "title": "Τρόμος στην Ουκρανία : Πάνω από 200 παγιδευμένοι σε ορυχείο μετά από διακοπή ρεύματος",
+      "url": "https://www.tothemaonline.com/Article/483867/tromos-sthn-oykrania-panw-apo-200-pagideymenoi-se-oryheio-meta-apo-diakoph-reymatos",
+      "domain": "tothemaonline.com",
+      "seendate": "20261230T063000Z"
     },
     {
-      "title": "Which countries support US aggression towards Cuba, and why?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 30 Dec 2026 14:02:56 +0000"
+      "title": "Ρωσία : 10 νεκροί , 27 τραυματίες στο Κουρσκ μετά από ουκρανική επιδρομή",
+      "url": "https://www.naftemporiki.gr/kosmos/2209867/rosia-10-nekroi-27-traymaties-sto-koyrsk-meta-apo-oykraniki-epidromi/",
+      "domain": "naftemporiki.gr",
+      "seendate": "20261230T111500Z"
     },
     {
-      "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-      "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 30 Dec 2026 13:59:10 +0000"
+      "title": "Ουκρανία : Νεκρός και τραυματίες στο Κίεβο από ρωσική επίθεση – Εκατοντάδες παγιδευμένοι σε ορυχείο",
+      "url": "https://www.kathimerini.gr/world/564683716/oykrania-nekros-kai-traymaties-sto-kievo-apo-rosiki-epithesi-ekatontades-pagideymenoi-se-orycheio/",
+      "domain": "kathimerini.gr",
+      "seendate": "20261230T080000Z"
     },
     {
-      "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Wed, 30 Dec 2026 13:56:46 +0000"
+      "title": "Ουκρανία : Διακοπές ρεύματος μετά το ρωσικό σφυροκόπημα - 223 εργαζόμενοι εγκλωβίστηκαν σε ορυχείο",
+      "url": "https://www.in.gr/2026/12/30/world/oukrania-diakopes-reymatos-meta-to-rosiko-sfyrokopima-223-ergazomenoi-egklovistikan-se-oryxeio/",
+      "domain": "in.gr",
+      "seendate": "20261230T054500Z"
+    },
+    {
+      "title": "Ουκρανία : 223 εργάτες αποκλείστηκαν σε ορυχείο μετά από ρωσικά πλήγματα",
+      "url": "https://www.sigmalive.com/news/international/1343761/oykrania-223-erghates-apoklistikan-se-orikhio-meta-apo-rosika-plighmata",
+      "domain": "sigmalive.com",
+      "seendate": "20261230T070000Z"
+    },
+    {
+      "title": "Ουκρανία : Διακοπή ρεύματος στο κεντρικό τμήμα , πάνω από 200 εργαζόμενοι παγιδευμένοι σε ορυχείο",
+      "url": "https://www.news247.gr/kosmos/oukrania-diakopi-revmatos-sto-kentriko-tmima-pano-apo-200-ergazomenoi-pagidevmenoi-se-orixeio/",
+      "domain": "news247.gr",
+      "seendate": "20261230T080000Z"
     }
   ]
 }
