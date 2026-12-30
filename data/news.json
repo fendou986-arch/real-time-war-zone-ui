@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-29T19:05:00.069806+00:00",
+  "generatedAt": "2026-12-30T00:28:21.720681+00:00",
   "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "US strike on Havana in maps and images",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "domain": "BBC",
-      "seendate": "Tue, 29 Dec 2026 13:34:52 GMT"
+      "seendate": "Tue, 29 Dec 2026 20:40:58 GMT"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Tue, 29 Dec 2026 21:34:32 GMT"
     },
     {
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -28,40 +34,34 @@
       "seendate": "Tue, 29 Dec 2026 17:54:00 GMT"
     },
     {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Tue, 29 Dec 2026 11:19:52 GMT"
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Wed, 30 Dec 2026 00:01:08 +0000"
     },
     {
-      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Tue, 29 Dec 2026 18:52:52 +0000"
+      "seendate": "Wed, 30 Dec 2026 00:00:00 +0000"
     },
     {
-      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+      "title": "Astronauts complete spacewalk to repair ISS cooling system",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Tue, 29 Dec 2026 18:51:11 +0000"
+      "seendate": "Tue, 29 Dec 2026 23:58:34 +0000"
     },
     {
-      "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-      "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+      "title": "Manchester City draw at Everton to stumble in Premier League title race",
+      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Tue, 29 Dec 2026 18:48:27 +0000"
+      "seendate": "Tue, 29 Dec 2026 23:52:07 +0000"
     },
     {
-      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Tue, 29 Dec 2026 18:43:30 +0000"
-    },
-    {
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Tue, 29 Dec 2026 18:01:22 +0000"
+      "seendate": "Tue, 29 Dec 2026 23:44:52 +0000"
     }
   ]
 }
