@@ -1,79 +1,67 @@
 {
-  "generatedAt": "2026-12-31T16:44:49Z",
-  "source": "gdelt",
+  "generatedAt": "2026-12-31T22:17:50.877281+00:00",
+  "source": "rss",
   "stale": false,
   "articles": [
     {
-      "title": "Υεμένη - 12 νεκροί από σαουδαραβική επιδρομή στην Αλ - Νταλέα",
-      "url": "https://www.alphatv.gr/kosmos/iemeni-12-nekroi-apo-saoudaraviki-epidromi-stin-al-ntalea/",
-      "domain": "alphatv.gr",
-      "seendate": "20261230T180000Z"
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 31 Dec 2026 21:09:02 GMT"
     },
     {
-      "title": "Δώδεκα νεκροί από σαουδαραβική αεροπορική επιδρομή εναντίον οχήματος στην Υεμένη",
-      "url": "https://www.inewsgr.com/500/dodeka-nekroi-apo-saoudaraviki-aeroporiki-epidromi-enantion-ochimatos-stin-yemeni.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261230T190000Z"
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 31 Dec 2026 21:46:27 GMT"
     },
     {
-      "title": "Δώδεκα νεκροί στην Υεμένη από σαουδαραβική αεροπορική επιδρομή",
-      "url": "https://www.voria.gr/article/dodeka-nekroi-stin-yemeni-apo-saoydarabiki-aeroporiki-epidromi",
-      "domain": "voria.gr",
-      "seendate": "20261230T190000Z"
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 31 Dec 2026 17:53:40 GMT"
     },
     {
-      "title": "Zelenskyy accuses Putin of  hypocrisy  as Russia strikes Ukraine hours before ceasefire – Channel 4 News",
-      "url": "https://www.channel4.com/news/zelenskyy-accuses-putin-of-hypocrisy-as-russia-strikes-ukraine-hours-before-ceasefire",
-      "domain": "channel4.com",
-      "seendate": "20261230T220000Z"
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
-      "title": "Guerre en Ukraine : mauvaise nouvelle pour Kiev ... après six mois darrêt , la Russie tire de nouveau ses missiles hypersoniques Kinjal très compliqués à intercepter",
-      "url": "https://www.lindependant.fr/2026/12/31/guerre-en-ukraine-mauvaise-nouvelle-pour-kiev-apres-six-mois-darret-la-russie-tire-de-nouveau-ses-missiles-hypersoniques-kinjal-tres-compliques-a-13725380.php",
-      "domain": "lindependant.fr",
-      "seendate": "20261231T053000Z"
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 31 Dec 2026 20:15:31 GMT"
     },
     {
-      "title": "Πόλεμος στο Σουδάν : Εικονολήπτης του Al Jazeera νεκρός σε αεροπορική επιδρομή",
-      "url": "https://www.inewsgr.com/182/polemos-sto-soudan-eikonoliptis-tou-Al-Jazeera-nekros-se-aeroporiki-epidromi.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261231T104500Z"
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 31 Dec 2026 21:17:56 +0000"
     },
     {
-      "title": "Body Language Expert Decodes Pentagon Pete  Little Fist During Trump Cuba Presser",
-      "url": "https://crooksandliars.com/2026/12/body-language-expert-decodes-pentagon",
-      "domain": "crooksandliars.com",
-      "seendate": "20261230T213000Z"
+      "title": "Lula excludes former environment minister from new cabinet",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 31 Dec 2026 20:56:00 +0000"
     },
     {
-      "title": "Russia pounds Ukraine power grid hours before New Year truce , trapping 223 miners underground",
-      "url": "https://www.lbc.co.uk/article/russia-pounds-ukraines-power-grid-hours-before-new-year-truce-5Hjdq8n_2/",
-      "domain": "lbc.co.uk",
-      "seendate": "20261231T120000Z"
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 31 Dec 2026 20:46:16 +0000"
     },
     {
-      "title": "যুক্তরাষ্ট্র - ইসরাইলি হামলার পরও ইরানের ৭০ শতাংশ ক্ষেপণাস্ত্র অক্ষত : মার্কিন গোয়েন্দা প্রতিবেদন : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত ) ",
-      "url": "https://www.dailynayadiganta.com/post/middle-east/1083476",
-      "domain": "dailynayadiganta.com",
-      "seendate": "20261231T060000Z"
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 31 Dec 2026 20:34:16 +0000"
     },
     {
-      "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 điểm chính",
-      "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html",
-      "domain": "vnexpress.net",
-      "seendate": "20261231T053000Z"
-    },
-    {
-      "title": "Πόλεμος στο Σουδάν : Εικονολήπτης του Al Jazeera νεκρός σε αεροπορική επιδρομή",
-      "url": "https://www.kathimerini.gr/world/564685966/polemos-sto-soydan-eikonoliptis-toy-al-jazeera-nekros-se-aeroporiki-epidromi/",
-      "domain": "kathimerini.gr",
-      "seendate": "20261231T071500Z"
-    },
-    {
-      "title": "Nga cảnh báo Pháp về hậu quả nếu bắn hạ tên lửa Nga",
-      "url": "https://giaoducthoidai.vn/nga-canh-bao-hau-qua-neu-phap-ban-ha-ten-lua-nga-tai-ukraine-post804701.html",
-      "domain": "giaoducthoidai.vn",
-      "seendate": "20261231T040000Z"
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "domain": "Al Jazeera",
+      "seendate": "Thu, 31 Dec 2026 20:28:53 +0000"
     }
   ]
 }
