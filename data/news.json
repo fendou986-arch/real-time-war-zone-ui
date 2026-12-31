@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:38:37Z",
+  "generatedAt": "2026-12-31T16:44:49Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -8,18 +8,6 @@
       "url": "https://www.alphatv.gr/kosmos/iemeni-12-nekroi-apo-saoudaraviki-epidromi-stin-al-ntalea/",
       "domain": "alphatv.gr",
       "seendate": "20261230T180000Z"
-    },
-    {
-      "title": "Υεμένη : 12 νεκροί σε αεροπορική επιδρομή της Σαουδικής Αραβίας",
-      "url": "https://www.newsbomb.gr/kosmos/story/1786671/yemeni-12-nekroi-se-aeroporiki-epidromi-tis-saoudikis-aravias",
-      "domain": "newsbomb.gr",
-      "seendate": "20261230T153000Z"
-    },
-    {
-      "title": "Υεμένη : Δώδεκα νεκροί από σαουδαραβική αεροπορική επιδρομή",
-      "url": "https://www.sigmalive.com/news/international/1343848/yemeni-dwdeka-nekri-apo-saoydaraviki-aeroporiki-epidromi",
-      "domain": "sigmalive.com",
-      "seendate": "20261230T150000Z"
     },
     {
       "title": "Δώδεκα νεκροί από σαουδαραβική αεροπορική επιδρομή εναντίον οχήματος στην Υεμένη",
@@ -40,16 +28,16 @@
       "seendate": "20261230T220000Z"
     },
     {
-      "title": "Ρωσία : 10 νεκροί , 27 τραυματίες στο Κουρσκ μετά από ουκρανική επιδρομή",
-      "url": "https://www.naftemporiki.gr/kosmos/2209867/rosia-10-nekroi-27-traymaties-sto-koyrsk-meta-apo-oykraniki-epidromi/",
-      "domain": "naftemporiki.gr",
-      "seendate": "20261230T111500Z"
-    },
-    {
       "title": "Guerre en Ukraine : mauvaise nouvelle pour Kiev ... après six mois darrêt , la Russie tire de nouveau ses missiles hypersoniques Kinjal très compliqués à intercepter",
       "url": "https://www.lindependant.fr/2026/12/31/guerre-en-ukraine-mauvaise-nouvelle-pour-kiev-apres-six-mois-darret-la-russie-tire-de-nouveau-ses-missiles-hypersoniques-kinjal-tres-compliques-a-13725380.php",
       "domain": "lindependant.fr",
       "seendate": "20261231T053000Z"
+    },
+    {
+      "title": "Πόλεμος στο Σουδάν : Εικονολήπτης του Al Jazeera νεκρός σε αεροπορική επιδρομή",
+      "url": "https://www.inewsgr.com/182/polemos-sto-soudan-eikonoliptis-tou-Al-Jazeera-nekros-se-aeroporiki-epidromi.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261231T104500Z"
     },
     {
       "title": "Body Language Expert Decodes Pentagon Pete  Little Fist During Trump Cuba Presser",
@@ -58,10 +46,10 @@
       "seendate": "20261230T213000Z"
     },
     {
-      "title": "ABDnin Küba saldırısı sonrası kritik görüşme : Anlaşmaya vardık",
-      "url": "https://www.haberekspres.com.tr/abdnin-kuba-saldirisi-sonrasi-kritik-gorusme-anlasmaya-vardik",
-      "domain": "haberekspres.com.tr",
-      "seendate": "20261230T120000Z"
+      "title": "Russia pounds Ukraine power grid hours before New Year truce , trapping 223 miners underground",
+      "url": "https://www.lbc.co.uk/article/russia-pounds-ukraines-power-grid-hours-before-new-year-truce-5Hjdq8n_2/",
+      "domain": "lbc.co.uk",
+      "seendate": "20261231T120000Z"
     },
     {
       "title": "যুক্তরাষ্ট্র - ইসরাইলি হামলার পরও ইরানের ৭০ শতাংশ ক্ষেপণাস্ত্র অক্ষত : মার্কিন গোয়েন্দা প্রতিবেদন : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত ) ",
@@ -74,6 +62,18 @@
       "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html",
       "domain": "vnexpress.net",
       "seendate": "20261231T053000Z"
+    },
+    {
+      "title": "Πόλεμος στο Σουδάν : Εικονολήπτης του Al Jazeera νεκρός σε αεροπορική επιδρομή",
+      "url": "https://www.kathimerini.gr/world/564685966/polemos-sto-soydan-eikonoliptis-toy-al-jazeera-nekros-se-aeroporiki-epidromi/",
+      "domain": "kathimerini.gr",
+      "seendate": "20261231T071500Z"
+    },
+    {
+      "title": "Nga cảnh báo Pháp về hậu quả nếu bắn hạ tên lửa Nga",
+      "url": "https://giaoducthoidai.vn/nga-canh-bao-hau-qua-neu-phap-ban-ha-ten-lua-nga-tai-ukraine-post804701.html",
+      "domain": "giaoducthoidai.vn",
+      "seendate": "20261231T040000Z"
     }
   ]
 }
