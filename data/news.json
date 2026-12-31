@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:41:18Z",
+  "generatedAt": "2026-12-31T08:38:37Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -28,12 +28,6 @@
       "seendate": "20261230T190000Z"
     },
     {
-      "title": "Ουκρανία : Πυραυλική επίθεση της Ρωσίας στο Κίεβο , λίγες ώρες πριν την εκεχειρία της Πρωτοχρονιάς",
-      "url": "https://www.naftemporiki.gr/kosmos/2209801/oykrania-pyrayliki-epithesi-tis-rosias-sto-kievo-liges-ores-prin-tin-ekecheiria-tis-protochronias/",
-      "domain": "naftemporiki.gr",
-      "seendate": "20261230T083000Z"
-    },
-    {
       "title": "Δώδεκα νεκροί στην Υεμένη από σαουδαραβική αεροπορική επιδρομή",
       "url": "https://www.voria.gr/article/dodeka-nekroi-stin-yemeni-apo-saoydarabiki-aeroporiki-epidromi",
       "domain": "voria.gr",
@@ -46,34 +40,40 @@
       "seendate": "20261230T220000Z"
     },
     {
-      "title": "Τρόμος στην Ουκρανία : Πάνω από 200 παγιδευμένοι σε ορυχείο μετά από διακοπή ρεύματος",
-      "url": "https://www.tothemaonline.com/Article/483867/tromos-sthn-oykrania-panw-apo-200-pagideymenoi-se-oryheio-meta-apo-diakoph-reymatos",
-      "domain": "tothemaonline.com",
-      "seendate": "20261230T063000Z"
-    },
-    {
       "title": "Ρωσία : 10 νεκροί , 27 τραυματίες στο Κουρσκ μετά από ουκρανική επιδρομή",
       "url": "https://www.naftemporiki.gr/kosmos/2209867/rosia-10-nekroi-27-traymaties-sto-koyrsk-meta-apo-oykraniki-epidromi/",
       "domain": "naftemporiki.gr",
       "seendate": "20261230T111500Z"
     },
     {
-      "title": "Ουκρανία : Νεκρός και τραυματίες στο Κίεβο από ρωσική επίθεση – Εκατοντάδες παγιδευμένοι σε ορυχείο",
-      "url": "https://www.kathimerini.gr/world/564683716/oykrania-nekros-kai-traymaties-sto-kievo-apo-rosiki-epithesi-ekatontades-pagideymenoi-se-orycheio/",
-      "domain": "kathimerini.gr",
-      "seendate": "20261230T080000Z"
+      "title": "Guerre en Ukraine : mauvaise nouvelle pour Kiev ... après six mois darrêt , la Russie tire de nouveau ses missiles hypersoniques Kinjal très compliqués à intercepter",
+      "url": "https://www.lindependant.fr/2026/12/31/guerre-en-ukraine-mauvaise-nouvelle-pour-kiev-apres-six-mois-darret-la-russie-tire-de-nouveau-ses-missiles-hypersoniques-kinjal-tres-compliques-a-13725380.php",
+      "domain": "lindependant.fr",
+      "seendate": "20261231T053000Z"
     },
     {
-      "title": "Ουκρανία : Διακοπές ρεύματος μετά το ρωσικό σφυροκόπημα - 223 εργαζόμενοι εγκλωβίστηκαν σε ορυχείο",
-      "url": "https://www.in.gr/2026/12/30/world/oukrania-diakopes-reymatos-meta-to-rosiko-sfyrokopima-223-ergazomenoi-egklovistikan-se-oryxeio/",
-      "domain": "in.gr",
-      "seendate": "20261230T054500Z"
+      "title": "Body Language Expert Decodes Pentagon Pete  Little Fist During Trump Cuba Presser",
+      "url": "https://crooksandliars.com/2026/12/body-language-expert-decodes-pentagon",
+      "domain": "crooksandliars.com",
+      "seendate": "20261230T213000Z"
     },
     {
-      "title": "Ουκρανία : 223 εργάτες αποκλείστηκαν σε ορυχείο μετά από ρωσικά πλήγματα",
-      "url": "https://www.sigmalive.com/news/international/1343761/oykrania-223-erghates-apoklistikan-se-orikhio-meta-apo-rosika-plighmata",
-      "domain": "sigmalive.com",
-      "seendate": "20261230T070000Z"
+      "title": "ABDnin Küba saldırısı sonrası kritik görüşme : Anlaşmaya vardık",
+      "url": "https://www.haberekspres.com.tr/abdnin-kuba-saldirisi-sonrasi-kritik-gorusme-anlasmaya-vardik",
+      "domain": "haberekspres.com.tr",
+      "seendate": "20261230T120000Z"
+    },
+    {
+      "title": "যুক্তরাষ্ট্র - ইসরাইলি হামলার পরও ইরানের ৭০ শতাংশ ক্ষেপণাস্ত্র অক্ষত : মার্কিন গোয়েন্দা প্রতিবেদন : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত ) ",
+      "url": "https://www.dailynayadiganta.com/post/middle-east/1083476",
+      "domain": "dailynayadiganta.com",
+      "seendate": "20261231T060000Z"
+    },
+    {
+      "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 điểm chính",
+      "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-diem-chinh-5161604.html",
+      "domain": "vnexpress.net",
+      "seendate": "20261231T053000Z"
     }
   ]
 }
