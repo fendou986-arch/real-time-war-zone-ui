@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:07:08Z",
+  "generatedAt": "2026-12-31T01:41:18Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -40,6 +40,12 @@
       "seendate": "20261230T190000Z"
     },
     {
+      "title": "Zelenskyy accuses Putin of  hypocrisy  as Russia strikes Ukraine hours before ceasefire – Channel 4 News",
+      "url": "https://www.channel4.com/news/zelenskyy-accuses-putin-of-hypocrisy-as-russia-strikes-ukraine-hours-before-ceasefire",
+      "domain": "channel4.com",
+      "seendate": "20261230T220000Z"
+    },
+    {
       "title": "Τρόμος στην Ουκρανία : Πάνω από 200 παγιδευμένοι σε ορυχείο μετά από διακοπή ρεύματος",
       "url": "https://www.tothemaonline.com/Article/483867/tromos-sthn-oykrania-panw-apo-200-pagideymenoi-se-oryheio-meta-apo-diakoph-reymatos",
       "domain": "tothemaonline.com",
@@ -68,12 +74,6 @@
       "url": "https://www.sigmalive.com/news/international/1343761/oykrania-223-erghates-apoklistikan-se-orikhio-meta-apo-rosika-plighmata",
       "domain": "sigmalive.com",
       "seendate": "20261230T070000Z"
-    },
-    {
-      "title": "Ουκρανία : Διακοπή ρεύματος στο κεντρικό τμήμα , πάνω από 200 εργαζόμενοι παγιδευμένοι σε ορυχείο",
-      "url": "https://www.news247.gr/kosmos/oukrania-diakopi-revmatos-sto-kentriko-tmima-pano-apo-200-ergazomenoi-pagidevmenoi-se-orixeio/",
-      "domain": "news247.gr",
-      "seendate": "20261230T080000Z"
     }
   ]
 }
