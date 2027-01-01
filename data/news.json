@@ -1,49 +1,43 @@
 {
-  "generatedAt": "2027-01-01T10:36:11Z",
+  "generatedAt": "2027-01-01T18:29:30Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "Πόλεμος στο Σουδάν : Εικονολήπτης του Al Jazeera νεκρός σε αεροπορική επιδρομή",
-      "url": "https://www.inewsgr.com/182/polemos-sto-soudan-eikonoliptis-tou-Al-Jazeera-nekros-se-aeroporiki-epidromi.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261231T104500Z"
+      "title": "Iran Denies US Claim It Provided Military Aid to Cuba",
+      "url": "https://english.aawsat.com/world/5359160-iran-denies-us-claim-it-provided-military-aid-cuba",
+      "domain": "english.aawsat.com",
+      "seendate": "20270101T104500Z"
     },
     {
-      "title": "Russia pounds Ukraine power grid hours before New Year truce , trapping 223 miners underground",
-      "url": "https://www.lbc.co.uk/article/russia-pounds-ukraines-power-grid-hours-before-new-year-truce-5Hjdq8n_2/",
-      "domain": "lbc.co.uk",
-      "seendate": "20261231T120000Z"
+      "title": "Iran denies US claim it provided military aid to Cuba",
+      "url": "https://www.freemalaysiatoday.com/category/world/2027/01/01/iran-denies-us-claim-it-provided-military-aid-to-cuba",
+      "domain": "freemalaysiatoday.com",
+      "seendate": "20270101T104500Z"
     },
     {
-      "title": "  Do not threaten u : Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
-      "domain": "cbc.ca",
-      "seendate": "20261231T123000Z"
+      "title": "Arab News | Iran denies US claim it provided military aid to Cuba",
+      "url": "https://www.arabnews.com/world/iran-denies-us-claim-it-provided-military-aid-to-cuba-3018482",
+      "domain": "arabnews.com",
+      "seendate": "20270101T103000Z"
     },
     {
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
-      "domain": "channelnewsasia.com",
-      "seendate": "20261231T113000Z"
-    },
-    {
-      "title": "Guerre en Iran : Téhéran se dit prêt à reprendre le conflit alors que Donald Trump envisagerait de nouvelles frappes",
-      "url": "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
-      "domain": "lexpress.fr",
-      "seendate": "20261231T153000Z"
-    },
-    {
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes",
-      "domain": "al-monitor.com",
-      "seendate": "20261231T111500Z"
+      "title": "Iran denies sending weapons to Cuba following US claim",
+      "url": "https://www.geo.tv/latest/697311-iran-denies-sending-weapons-to-cuba-following-us-claim",
+      "domain": "geo.tv",
+      "seendate": "20270101T164500Z"
     },
     {
       "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
       "url": "https://www.theage.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
       "domain": "theage.com.au",
       "seendate": "20261231T201500Z"
+    },
+    {
+      "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
+      "url": "https://www.wral.com/news/ap/3f0e9-israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+      "domain": "wral.com",
+      "seendate": "20270101T163000Z"
     },
     {
       "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
@@ -58,22 +52,28 @@
       "seendate": "20261231T200000Z"
     },
     {
-      "title": "Trump mulls resuming Iran strikes",
-      "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
-      "domain": "cnbc.com",
-      "seendate": "20261231T161500Z"
+      "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
+      "url": "https://www.news4jax.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
+      "domain": "news4jax.com",
+      "seendate": "20270101T140000Z"
     },
     {
-      "title": "Iran warns it is  locked and loaded  and  ready for war  as it claimed Trump is preparing to resume military action",
-      "url": "https://www.dailymail.com/news/article-16404009/Iran-warns-locked-loaded-ready-war-claimed-Trump-preparing-resume-military-action.html",
-      "domain": "dailymail.com",
-      "seendate": "20261231T140000Z"
+      "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
+      "url": "https://www.manilatimes.net/2027/01/01/world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/2499860",
+      "domain": "manilatimes.net",
+      "seendate": "20270101T153000Z"
     },
     {
-      "title": "Tayfun füzeleri ve Türkiyenin değişen caydırıcılık paradigması - Haber 7 Yazarı Mehmet Acet",
-      "url": "https://www.haber7.com/yazarlar/mehmet-acet/3689593-tayfun-fuzeleri-ve-turkiyenin-degisen-caydiricilik-paradigmasi",
-      "domain": "haber7.com",
-      "seendate": "20270101T063000Z"
+      "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
+      "url": "https://lancasteronline.com/news/world/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_f7be0055-6568-5103-b595-00a02666b169.html",
+      "domain": "lancasteronline.com",
+      "seendate": "20270101T154500Z"
+    },
+    {
+      "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
+      "url": "https://www.news-gazette.com/news/nation-world/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_122e9369-bdc6-5025-9915-2656b8b13adf.html",
+      "domain": "news-gazette.com",
+      "seendate": "20270101T173000Z"
     }
   ]
 }
