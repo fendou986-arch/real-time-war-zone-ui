@@ -1,67 +1,79 @@
 {
-  "generatedAt": "2027-01-01T02:52:15.906079+00:00",
-  "source": "rss",
+  "generatedAt": "2027-01-01T10:36:11Z",
+  "source": "gdelt",
   "stale": false,
   "articles": [
     {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 01 Jan 2027 01:43:18 GMT"
+      "title": "Πόλεμος στο Σουδάν : Εικονολήπτης του Al Jazeera νεκρός σε αεροπορική επιδρομή",
+      "url": "https://www.inewsgr.com/182/polemos-sto-soudan-eikonoliptis-tou-Al-Jazeera-nekros-se-aeroporiki-epidromi.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261231T104500Z"
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 31 Dec 2026 23:49:15 GMT"
+      "title": "Russia pounds Ukraine power grid hours before New Year truce , trapping 223 miners underground",
+      "url": "https://www.lbc.co.uk/article/russia-pounds-ukraines-power-grid-hours-before-new-year-truce-5Hjdq8n_2/",
+      "domain": "lbc.co.uk",
+      "seendate": "20261231T120000Z"
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 31 Dec 2026 21:09:02 GMT"
+      "title": "  Do not threaten u : Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
+      "domain": "cbc.ca",
+      "seendate": "20261231T123000Z"
     },
     {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 31 Dec 2026 21:46:27 GMT"
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
+      "domain": "channelnewsasia.com",
+      "seendate": "20261231T113000Z"
     },
     {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Fri, 01 Jan 2027 01:08:55 GMT"
+      "title": "Guerre en Iran : Téhéran se dit prêt à reprendre le conflit alors que Donald Trump envisagerait de nouvelles frappes",
+      "url": "https://www.lexpress.fr/monde/proche-moyen-orient/guerre-en-iran-teheran-se-dit-pret-a-reprendre-le-conflit-alors-que-donald-trump-envisagerait-de-7T3PV6KBF5GODNZCLD5JEVHYF4/",
+      "domain": "lexpress.fr",
+      "seendate": "20261231T153000Z"
     },
     {
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 01 Jan 2027 02:18:25 +0000"
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes",
+      "domain": "al-monitor.com",
+      "seendate": "20261231T111500Z"
     },
     {
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 01 Jan 2027 01:41:26 +0000"
+      "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
+      "url": "https://www.theage.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
+      "domain": "theage.com.au",
+      "seendate": "20261231T201500Z"
     },
     {
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 01 Jan 2027 01:34:18 +0000"
+      "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
+      "url": "https://www.watoday.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
+      "domain": "watoday.com.au",
+      "seendate": "20261231T200000Z"
     },
     {
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 01 Jan 2027 01:05:39 +0000"
+      "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
+      "url": "https://www.brisbanetimes.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
+      "domain": "brisbanetimes.com.au",
+      "seendate": "20261231T200000Z"
     },
     {
-      "title": "Betting on the Cuba strike: What we know",
-      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "domain": "Al Jazeera",
-      "seendate": "Fri, 01 Jan 2027 00:58:06 +0000"
+      "title": "Trump mulls resuming Iran strikes",
+      "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
+      "domain": "cnbc.com",
+      "seendate": "20261231T161500Z"
+    },
+    {
+      "title": "Iran warns it is  locked and loaded  and  ready for war  as it claimed Trump is preparing to resume military action",
+      "url": "https://www.dailymail.com/news/article-16404009/Iran-warns-locked-loaded-ready-war-claimed-Trump-preparing-resume-military-action.html",
+      "domain": "dailymail.com",
+      "seendate": "20261231T140000Z"
+    },
+    {
+      "title": "Tayfun füzeleri ve Türkiyenin değişen caydırıcılık paradigması - Haber 7 Yazarı Mehmet Acet",
+      "url": "https://www.haber7.com/yazarlar/mehmet-acet/3689593-tayfun-fuzeleri-ve-turkiyenin-degisen-caydiricilik-paradigmasi",
+      "domain": "haber7.com",
+      "seendate": "20270101T063000Z"
     }
   ]
 }
