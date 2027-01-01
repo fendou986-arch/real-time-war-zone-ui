@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:29:30Z",
+  "generatedAt": "2027-01-01T23:59:31Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -28,28 +28,10 @@
       "seendate": "20270101T164500Z"
     },
     {
-      "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
-      "url": "https://www.theage.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
-      "domain": "theage.com.au",
-      "seendate": "20261231T201500Z"
-    },
-    {
       "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
       "url": "https://www.wral.com/news/ap/3f0e9-israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
       "domain": "wral.com",
       "seendate": "20270101T163000Z"
-    },
-    {
-      "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
-      "url": "https://www.watoday.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
-      "domain": "watoday.com.au",
-      "seendate": "20261231T200000Z"
-    },
-    {
-      "title": "Iran - US conflict : Foreign Minister Abbas Araghchi warns of all - out warfare as US officials weigh new strikes",
-      "url": "https://www.brisbanetimes.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
-      "domain": "brisbanetimes.com.au",
-      "seendate": "20261231T200000Z"
     },
     {
       "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
@@ -74,6 +56,24 @@
       "url": "https://www.news-gazette.com/news/nation-world/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_122e9369-bdc6-5025-9915-2656b8b13adf.html",
       "domain": "news-gazette.com",
       "seendate": "20270101T173000Z"
+    },
+    {
+      "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
+      "url": "https://www.news-gazette.com/news/nation-world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_122e9369-bdc6-5025-9915-2656b8b13adf.html",
+      "domain": "news-gazette.com",
+      "seendate": "20270101T130000Z"
+    },
+    {
+      "title": "  Nothing imminent  planned against Iran , Trump says after reports he was weighing strikes",
+      "url": "https://www.the-star.co.ke/news/world/2027-01-01-nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes",
+      "domain": "the-star.co.ke",
+      "seendate": "20270101T104500Z"
+    },
+    {
+      "title": "  Nothing imminent  planned against Iran , Trump says after reports he was weighing strikes",
+      "url": "https://www.myjoyonline.com/nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes/",
+      "domain": "myjoyonline.com",
+      "seendate": "20270101T174500Z"
     }
   ]
 }
