@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-31T22:17:50.877281+00:00",
+  "generatedAt": "2027-01-01T02:52:15.906079+00:00",
   "source": "rss",
   "stale": false,
   "articles": [
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Fri, 01 Jan 2027 01:43:18 GMT"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "domain": "BBC",
+      "seendate": "Thu, 31 Dec 2026 23:49:15 GMT"
+    },
     {
       "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
@@ -16,52 +28,40 @@
       "seendate": "Thu, 31 Dec 2026 21:46:27 GMT"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "domain": "BBC",
-      "seendate": "Thu, 31 Dec 2026 17:53:40 GMT"
+      "seendate": "Fri, 01 Jan 2027 01:08:55 GMT"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 31 Dec 2026 12:33:17 GMT"
-    },
-    {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "domain": "BBC",
-      "seendate": "Thu, 31 Dec 2026 20:15:31 GMT"
-    },
-    {
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 31 Dec 2026 21:17:56 +0000"
+      "seendate": "Fri, 01 Jan 2027 02:18:25 +0000"
     },
     {
-      "title": "Lula excludes former environment minister from new cabinet",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 31 Dec 2026 20:56:00 +0000"
+      "seendate": "Fri, 01 Jan 2027 01:41:26 +0000"
     },
     {
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 31 Dec 2026 20:46:16 +0000"
+      "seendate": "Fri, 01 Jan 2027 01:34:18 +0000"
     },
     {
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 31 Dec 2026 20:34:16 +0000"
+      "seendate": "Fri, 01 Jan 2027 01:05:39 +0000"
     },
     {
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "title": "Betting on the Cuba strike: What we know",
+      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
       "domain": "Al Jazeera",
-      "seendate": "Thu, 31 Dec 2026 20:28:53 +0000"
+      "seendate": "Fri, 01 Jan 2027 00:58:06 +0000"
     }
   ]
 }
