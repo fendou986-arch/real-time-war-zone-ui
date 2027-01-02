@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:59:31Z",
+  "generatedAt": "2027-01-02T05:34:26Z",
   "source": "gdelt",
   "stale": false,
   "articles": [
@@ -22,10 +22,34 @@
       "seendate": "20270101T103000Z"
     },
     {
+      "title": "The Latest : US and Israel have launched joint campaign against Iran",
+      "url": "https://www.wsbradio.com/news/world/latest-us-israel/JGKPYA64MQZMZAJVEPBGSG4AOA/",
+      "domain": "wsbradio.com",
+      "seendate": "20270102T033000Z"
+    },
+    {
+      "title": "The Latest : US and Israel have launched joint campaign against Iran",
+      "url": "http://www.idahopress.com/ap_news/us/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/article_708a0e24-a8d7-57a5-9473-0756516f29db.html",
+      "domain": "idahopress.com",
+      "seendate": "20270102T030000Z"
+    },
+    {
       "title": "Iran denies sending weapons to Cuba following US claim",
       "url": "https://www.geo.tv/latest/697311-iran-denies-sending-weapons-to-cuba-following-us-claim",
       "domain": "geo.tv",
       "seendate": "20270101T164500Z"
+    },
+    {
+      "title": "Iran Balas Serangan , Rudal Beterbangan di Langit Israel",
+      "url": "https://www.cnnindonesia.com/internasional/20270102085458-120-1445351/iran-balas-serangan-rudal-beterbangan-di-langit-israel",
+      "domain": "cnnindonesia.com",
+      "seendate": "20270102T034500Z"
+    },
+    {
+      "title": "新闻蒸馏器｜美以重启对伊朗大规模空袭 ： 目标直指最高领袖与核设施",
+      "url": "https://www.163.com/dy/article/LFKMLRNF0514R9P4.html",
+      "domain": "163.com",
+      "seendate": "20270102T030000Z"
     },
     {
       "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
@@ -34,46 +58,22 @@
       "seendate": "20270101T163000Z"
     },
     {
-      "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
-      "url": "https://www.news4jax.com/news/world/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/",
-      "domain": "news4jax.com",
-      "seendate": "20270101T140000Z"
+      "title": "中东战争重燃之际 ， 美国和以色列对伊朗发动新一轮袭击",
+      "url": "http://www.ftchinese.com/interactive/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "domain": "ftchinese.com",
+      "seendate": "20270102T020000Z"
     },
     {
-      "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
-      "url": "https://www.manilatimes.net/2027/01/01/world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/2499860",
-      "domain": "manilatimes.net",
-      "seendate": "20270101T153000Z"
+      "title": "AS - Israel Kembali Lancarkan Serangan Besar - besaran ke Iran , Ledakan Mengguncang Teheran dan Kota - kota Lain",
+      "url": "https://koran-jakarta.com/2027-01-02/as-israel-kembali-lancarkan-serangan-besar-besaran-ke-iran-ledakan-mengguncang-teheran-dan-kota-kota-lain",
+      "domain": "koran-jakarta.com",
+      "seendate": "20270102T020000Z"
     },
     {
-      "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
-      "url": "https://lancasteronline.com/news/world/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_f7be0055-6568-5103-b595-00a02666b169.html",
-      "domain": "lancasteronline.com",
-      "seendate": "20270101T154500Z"
-    },
-    {
-      "title": "Iran will meet with regional foreign ministers as tensions rise , and other Mideast news",
-      "url": "https://www.news-gazette.com/news/nation-world/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_122e9369-bdc6-5025-9915-2656b8b13adf.html",
-      "domain": "news-gazette.com",
-      "seendate": "20270101T173000Z"
-    },
-    {
-      "title": "Israeli strikes kill 14 Palestinians , and other Mideast news",
-      "url": "https://www.news-gazette.com/news/nation-world/israeli-strikes-kill-14-palestinians-and-other-mideast-news/article_122e9369-bdc6-5025-9915-2656b8b13adf.html",
-      "domain": "news-gazette.com",
-      "seendate": "20270101T130000Z"
-    },
-    {
-      "title": "  Nothing imminent  planned against Iran , Trump says after reports he was weighing strikes",
-      "url": "https://www.the-star.co.ke/news/world/2027-01-01-nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes",
-      "domain": "the-star.co.ke",
-      "seendate": "20270101T104500Z"
-    },
-    {
-      "title": "  Nothing imminent  planned against Iran , Trump says after reports he was weighing strikes",
-      "url": "https://www.myjoyonline.com/nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes/",
-      "domain": "myjoyonline.com",
-      "seendate": "20270101T174500Z"
+      "title": "Mỹ và Israel nối lại không kích Iran , nguy cơ xung đột lan rộng",
+      "url": "https://kinhtedothi.vn/my-va-israel-noi-lai-khong-kich-iran-nguy-co-xung-dot-lan-rong-259270102075445052.htm",
+      "domain": "kinhtedothi.vn",
+      "seendate": "20270102T024500Z"
     }
   ]
 }
